@@ -16,6 +16,12 @@
   nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
   nav a{color:#fff;text-decoration:none;padding:7px 12px;border-radius:20px;background:rgba(255,255,255,.12);font-size:14px;font-weight:bold}
   nav a.on{background:var(--jaune);color:#222}
+  .onglets{display:flex;gap:6px;margin:0 0 10px}
+  .onglets a{flex:1;text-align:center;color:#fff;text-decoration:none;padding:10px 8px;border-radius:8px 8px 0 0;background:rgba(0,0,0,.18);font-size:15px;font-weight:bold;border-bottom:4px solid transparent}
+  .onglets a.on{background:rgba(255,255,255,.18);border-bottom-color:var(--jaune)}
+  body.co header{background:var(--bleu)}
+  body.co .onglets a.on{border-bottom-color:#fff}
+  body.co nav a.on{background:#fff;color:var(--bleu2)}
   #recherche{flex:1;min-width:200px;padding:9px 12px;border-radius:20px;border:0;font-size:15px}
   main{max-width:860px;margin:0 auto;padding:16px 10px 60px}
   .jour{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:var(--txt);border:1px solid #E4E2DA}
@@ -71,10 +77,14 @@
 <body>
 <header><div class="hwrap">
   <div class="marque">Veille TUNEPS · Medicus</div>
-  <div class="titre">Historique des appels d'offres et consultations</div>
+  <div class="titre" id="titre">Historique des appels d'offres</div>
+  <div class="onglets">
+    <a href="#ao" id="o-ao">&#128203; Appels d'offres</a>
+    <a href="#co" id="o-co">&#9889; Consultations</a>
+  </div>
   <nav>
-    <a href="#" id="n-jours">&#128197; Par jour</a>
-    <a href="#suivis" id="n-suivis">&#11088; Avis suivis</a>
+    <a href="#ao" id="n-jours">&#128197; Par jour</a>
+    <a href="#ao/suivis" id="n-suivis">&#11088; Avis suivis</a>
     <input id="recherche" type="search" placeholder="Rechercher : N°, produit, acheteur…">
   </nav>
 </div></header>
@@ -120,6 +130,10 @@ const Interets = {
 };
 
 // ---------- données
+// ---------- source affichée : appels d'offres OU consultations, jamais mélangés
+let SRC = "ao";
+const NOM = {ao: "appels d'offres", consultation: "consultations"};
+const COURT = src => src === "ao" ? "ao" : "co";
 const cache = {};
 async function jours() {
   if (!cache.jours) {
@@ -139,7 +153,7 @@ async function tousLesAvis() {   // le plus récent d'abord, sans doublon
   const vus = new Set(), liste = [];
   for (const j of await jours()) {
     const d = await jour(j.date);
-    for (const src of ["ao", "consultation"])
+    for (const src of [SRC])
       for (const a of d[src] || []) {
         const k = Interets.cle(src, a.no);
         if (!vus.has(k)) { vus.add(k); liste.push({...a, src, jour: j.date}); }
@@ -180,7 +194,7 @@ function carte(a, src, opts = {}) {
     info += `<tr><td>Produits (${a.lots.length} lots)</td><td>${a.lots.map(l => `<div class="lot">${esc(l)}</div>`).join("")}</td></tr>`;
   info += `<tr><td>Publié le</td><td>${esc(dateFr(a.publie))}</td></tr>`;
   info += `<tr><td>Date limite</td><td>${a.ancienne_limite ? `<span style="color:#999;text-decoration:line-through">${esc(dateFr(a.ancienne_limite))}</span> &rarr; ` : ""}<b>${esc(dateFr(a.limite) + heure(a.limite))}</b></td></tr>`;
-  if (opts.jour) info += `<tr><td>Reçu le</td><td><a href="#j=${a.jour}">${esc(dateFr(a.jour, true))}</a></td></tr>`;
+  if (opts.jour) info += `<tr><td>Reçu le</td><td><a href="#${COURT(src)}/j=${a.jour}">${esc(dateFr(a.jour, true))}</a></td></tr>`;
   return `<div class="carte${co}${a.prio ? " prio" : ""}${on ? " interesse" : ""}${n !== null && n < 0 ? " ferme" : ""}" data-cle="${esc(cle)}">
     ${a.prio ? `<span class="badge prio">&#127973; PRIORITAIRE · hôpital de circonscription</span>` : ""}
     ${a.reporte ? `<span class="badge rep">&#128257; Délai reporté</span>` : ""}
@@ -221,27 +235,38 @@ function blocSource(liste, src) {
 // ---------- vues
 function nav(id) {
   for (const x of ["n-jours", "n-suivis"]) $("#" + x).classList.toggle("on", x === id);
+  const c = COURT(SRC);
+  document.body.classList.toggle("co", c === "co");
+  $("#o-ao").classList.toggle("on", c === "ao");
+  $("#o-co").classList.toggle("on", c === "co");
+  $("#n-jours").href = "#" + c;
+  $("#n-suivis").href = "#" + c + "/suivis";
+  $("#titre").textContent = "Historique des " + NOM[SRC];
+  $("#recherche").placeholder = SRC === "ao" ? "Rechercher un appel d'offres : N°, produit, acheteur…"
+                                             : "Rechercher une consultation : N°, produit, acheteur…";
+  document.title = (SRC === "ao" ? "Appels d'offres" : "Consultations") + " · Veille TUNEPS Medicus";
 }
 
 async function vueAccueil() {
   nav("n-jours");
-  const js = await jours();
-  if (!js.length) return `<div class="vide">Aucun envoi enregistré pour le moment.</div>`;
-  return js.map(j => `<a class="jour" href="#j=${j.date}">
+  const js = (await jours()).filter(j => j[SRC]);
+  if (!js.length) return `<div class="vide">Aucun envoi de ${NOM[SRC]} enregistré pour le moment.</div>`;
+  const c = COURT(SRC);
+  return js.map(j => `<a class="jour" href="#${c}/j=${j.date}">
       <span class="d">&#128197; ${esc(dateFr(j.date, true))}</span>
       <span class="pastilles">
-        ${j.ao ? `<span class="p ao">&#128203; ${j.ao} appel${j.ao > 1 ? "s" : ""} d'offres</span>` : ""}
-        ${j.consultation ? `<span class="p co">&#9889; ${j.consultation} consultation${j.consultation > 1 ? "s" : ""}</span>` : ""}
+        ${SRC === "ao" ? `<span class="p ao">&#128203; ${j.ao} appel${j.ao > 1 ? "s" : ""} d'offres</span>`
+                       : `<span class="p co">&#9889; ${j.consultation} consultation${j.consultation > 1 ? "s" : ""}</span>`}
       </span></a>`).join("") + note();
 }
 
 async function vueJour(d) {
   nav("n-jours");
   const donnees = await jour(d);
-  const corps = blocSource(donnees.ao, "ao") + blocSource(donnees.consultation, "consultation");
-  return `<a class="retour" href="#">&larr; Tous les jours</a>
+  const corps = blocSource(donnees[SRC], SRC);
+  return `<a class="retour" href="#${COURT(SRC)}">&larr; Tous les jours</a>
     <div style="font-size:22px;font-weight:bold;margin:4px 2px">&#128197; ${esc(dateFr(d, true))}</div>
-    ${corps || `<div class="vide">Aucun avis envoyé ce jour-là.</div>`}` + note();
+    ${corps || `<div class="vide">Aucun ${SRC === "ao" ? "appel d'offres" : "consultation"} envoyé ce jour-là.</div>`}` + note();
 }
 
 let filtreSuivis = "ouverts";
@@ -251,13 +276,13 @@ async function vueSuivis() {
   const nb = liste.length;
   if (filtreSuivis === "ouverts") liste = liste.filter(a => (restants(a.limite) ?? 0) >= 0);
   liste.sort((x, y) => (x.limite || "").localeCompare(y.limite || ""));
-  return `<div style="font-size:22px;font-weight:bold;margin:4px 2px">&#11088; Avis suivis (${nb})</div>
+  return `<div style="font-size:22px;font-weight:bold;margin:4px 2px">&#11088; ${SRC === "ao" ? "Appels d'offres" : "Consultations"} suivis (${nb})</div>
     <div class="filtres">
       <button data-filtre="ouverts" class="${filtreSuivis === "ouverts" ? "on" : ""}">Encore ouverts</button>
       <button data-filtre="tous" class="${filtreSuivis === "tous" ? "on" : ""}">Tous, y compris clôturés</button>
     </div>
     ${liste.length ? liste.map(a => carte(a, a.src, {famille: true, jour: true})).join("")
-      : `<div class="vide">Aucun avis suivi${filtreSuivis === "ouverts" && nb ? " encore ouvert" : ""}. Cochez « Intéressé » sur un avis pour le retrouver ici.</div>`}` + note();
+      : `<div class="vide">Aucun${SRC === "ao" ? " appel d'offres suivi" : "e consultation suivie"}${filtreSuivis === "ouverts" && nb ? " encore ouvert" : ""}. Cochez « Intéressé » sur un avis pour le retrouver ici.</div>`}` + note();
 }
 
 async function vueRecherche(q) {
@@ -269,7 +294,7 @@ async function vueRecherche(q) {
     return mots.every(m => t.includes(m));
   });
   return `<div style="font-size:20px;font-weight:bold;margin:4px 2px 10px">&#128269; ${liste.length} résultat${liste.length > 1 ? "s" : ""} pour « ${esc(q)} »</div>
-    ${liste.slice(0, 200).map(a => carte(a, a.src, {famille: true, jour: true})).join("") || `<div class="vide">Aucun avis trouvé.</div>`}`;
+    ${liste.slice(0, 200).map(a => carte(a, a.src, {famille: true, jour: true})).join("") || `<div class="vide">Aucun${SRC === "ao" ? " appel d'offres trouvé" : "e consultation trouvée"}.</div>`}`;
 }
 
 function note() {
@@ -281,7 +306,10 @@ function note() {
 
 async function afficher() {
   const q = $("#recherche").value.trim();
-  const h = decodeURIComponent(location.hash.slice(1));
+  let h = decodeURIComponent(location.hash.slice(1));
+  // adresses : #ao, #co, #ao/j=AAAA-MM-JJ, #co/suivis… (les anciens liens #j=… et #suivis restent valables)
+  const m = h.match(/^(ao|co)(?:\/(.*))?$/);
+  if (m) { SRC = m[1] === "co" ? "consultation" : "ao"; h = m[2] || ""; }
   let html;
   if (q.length >= 2) html = await vueRecherche(q);
   else if (h.startsWith("j=")) html = await vueJour(h.slice(2));

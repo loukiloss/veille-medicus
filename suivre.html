@@ -40,7 +40,7 @@ function afficher(icone, titre, texte) {
     ${no ? `<div class="no">${esc(no)}</div>` : ""}
     <div class="texte">${texte}</div>
     <div class="boutons">
-      <a class="principal" href="./#suivis">&#11088; Voir tous mes avis suivis</a>
+      <a class="principal" href="./#${consultation ? "co" : "ao"}/suivis">&#11088; Voir ${consultation ? "mes consultations suivies" : "mes appels d'offres suivis"}</a>
       <button class="secondaire" onclick="window.close(); document.querySelector('.petit').style.display='block'">Fermer</button>
     </div>
     <div class="petit" style="display:none">Vous pouvez fermer cet onglet et revenir à l'e-mail.</div>`;
