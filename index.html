@@ -40,7 +40,7 @@
   .carte{background:#fff;border-radius:10px;padding:16px 18px;margin-bottom:14px;border:1px solid #E4E2DA}
   .carte.co{border:1px solid var(--bleuclair)}
   .carte.prio{background:#FFF8DC;border:3px solid var(--jaune);border-left:10px solid var(--jaune)}
-  .carte.interesse{box-shadow:0 0 0 3px #1E7B34}
+  .carte.st-suivi{box-shadow:0 0 0 3px #1E7B34}
   .carte.ferme{opacity:.6}
   .lab{font-size:11px;color:var(--gris);text-transform:uppercase;letter-spacing:1px}
   .no{display:inline-flex;align-items:center;gap:8px;margin:3px 0 10px}
@@ -63,9 +63,15 @@
   .delai{font-weight:bold;font-size:14px;padding:5px 12px;border-radius:20px}
   .fiche{text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:6px;background:var(--taupe);color:#fff}
   .co .fiche{background:var(--bleu)}
-  .interet{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:bold;padding:8px 14px;border-radius:6px;border:2px solid #1E7B34;color:#1E7B34;background:#fff;user-select:none}
-  .interet input{width:20px;height:20px;accent-color:#1E7B34;cursor:pointer}
-  .interet.on{background:#1E7B34;color:#fff}
+  .etats{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .etat{cursor:pointer;font-weight:bold;font-size:14px;padding:8px 12px;border-radius:6px;border:2px solid;background:#fff;user-select:none}
+  .etat.suivi{border-color:#1E7B34;color:#1E7B34}.etat.suivi.on{background:#1E7B34;color:#fff}
+  .etat.postule{border-color:#1F5FA8;color:#1F5FA8}.etat.postule.on{background:#1F5FA8;color:#fff}
+  .etat.exclu{border-color:#B42318;color:#B42318}.etat.exclu.on{background:#B42318;color:#fff}
+  .carte.st-postule{box-shadow:0 0 0 3px #1F5FA8}
+  .carte.st-exclu{opacity:.75;box-shadow:0 0 0 3px #B42318}
+  .badge.num{background:#222;color:#fff}
+  .masques{font-size:13px;color:var(--gris);margin:-4px 2px 10px}
   .vide{background:#fff;border-radius:10px;padding:20px;text-align:center;color:var(--gris)}
   .retour{display:inline-block;margin-bottom:6px;color:var(--taupe);font-weight:bold;text-decoration:none}
   .note{font-size:13px;color:var(--gris);text-align:center;margin-top:30px}
@@ -84,7 +90,9 @@
   </div>
   <nav>
     <a href="#ao" id="n-jours">&#128197; Par jour</a>
-    <a href="#ao/suivis" id="n-suivis">&#11088; Avis suivis</a>
+    <a href="#ao/suivis" id="n-suivis">&#11088; Suivis</a>
+    <a href="#ao/postules" id="n-postules">&#9989; Postulés</a>
+    <a href="#ao/exclus" id="n-exclus">&#10006; Exclus</a>
     <input id="recherche" type="search" placeholder="Rechercher : N°, produit, acheteur…">
   </nav>
 </div></header>
@@ -98,32 +106,43 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 const JOURS = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
 
-// ---------- cases « Intéressé » : base partagée (Supabase) ou, à défaut, cet appareil
+// ---------- état de chaque avis (suivi / postulé / exclu) : base partagée (Supabase) ou, à défaut, cet appareil
+const ETATS = {suivi: "&#11088; Suivre", postule: "&#9989; Déjà postulé", exclu: "&#10006; Exclure"};
 const Interets = {
-  set: new Set(),
+  map: new Map(),            // cle -> {statut, maj}
   partage: !!(CFG.supabaseUrl && CFG.supabaseKey),
   cle: (src, no) => src + ":" + no,
+  statut(cle) { const x = this.map.get(cle); return x ? x.statut : ""; },
   entetes() { return {apikey: CFG.supabaseKey, "Content-Type": "application/json"}; },
   async charger() {
     if (this.partage) {
       try {
-        const r = await fetch(CFG.supabaseUrl + "/rest/v1/interets?select=cle", {headers: this.entetes()});
-        if (r.ok) { this.set = new Set((await r.json()).map(x => x.cle)); return; }
+        const r = await fetch(CFG.supabaseUrl + "/rest/v1/interets?select=cle,statut,maj_le", {headers: this.entetes()});
+        if (r.ok) { this.map = new Map((await r.json()).map(x => [x.cle, {statut: x.statut || "suivi", maj: x.maj_le || ""}])); return; }
       } catch (e) {}
       this.erreur = true;
     }
-    this.set = new Set(JSON.parse(localStorage.getItem("veille_interets") || "[]"));
+    this.map = new Map(JSON.parse(localStorage.getItem("veille_etats") || "[]"));
   },
-  async basculer(cle, on) {
-    on ? this.set.add(cle) : this.set.delete(cle);
+  async definir(cle, statut) {          // statut vide = retirer
+    const avant = this.map.get(cle);
+    const maj = new Date().toISOString();
+    statut ? this.map.set(cle, {statut, maj}) : this.map.delete(cle);
     if (this.partage) {
       const url = CFG.supabaseUrl + "/rest/v1/interets";
-      const r = on
-        ? await fetch(url, {method: "POST", headers: {...this.entetes(), Prefer: "resolution=merge-duplicates"}, body: JSON.stringify({cle})})
-        : await fetch(url + "?cle=eq." + encodeURIComponent(cle), {method: "DELETE", headers: this.entetes()});
-      if (!r.ok) { alert("La case n'a pas pu être enregistrée. Vérifiez la connexion internet."); return false; }
+      let r;
+      try {
+        r = statut
+          ? await fetch(url, {method: "POST", headers: {...this.entetes(), Prefer: "resolution=merge-duplicates"}, body: JSON.stringify({cle, statut, maj_le: maj})})
+          : await fetch(url + "?cle=eq." + encodeURIComponent(cle), {method: "DELETE", headers: this.entetes()});
+      } catch (e) {}
+      if (!r || !r.ok) {
+        avant ? this.map.set(cle, avant) : this.map.delete(cle);
+        alert("Le choix n'a pas pu être enregistré. Vérifiez la connexion internet.");
+        return false;
+      }
     } else {
-      localStorage.setItem("veille_interets", JSON.stringify([...this.set]));
+      localStorage.setItem("veille_etats", JSON.stringify([...this.map]));
     }
     return true;
   }
@@ -149,11 +168,11 @@ async function jour(d) {
   }
   return cache[d];
 }
-async function tousLesAvis() {   // le plus récent d'abord, sans doublon
+async function tousLesAvis(sources = [SRC]) {   // le plus récent d'abord, sans doublon
   const vus = new Set(), liste = [];
   for (const j of await jours()) {
     const d = await jour(j.date);
-    for (const src of [SRC])
+    for (const src of sources)
       for (const a of d[src] || []) {
         const k = Interets.cle(src, a.no);
         if (!vus.has(k)) { vus.add(k); liste.push({...a, src, jour: j.date}); }
@@ -184,7 +203,7 @@ function pastilleDelai(n) {
 }
 
 function carte(a, src, opts = {}) {
-  const cle = Interets.cle(src, a.no), on = Interets.set.has(cle), n = restants(a.limite);
+  const cle = Interets.cle(src, a.no), st = Interets.statut(cle), n = restants(a.limite);
   const co = src !== "ao" ? " co" : "";
   const objet = a.objet || a.objet_ar;
   let info = "";
@@ -195,10 +214,11 @@ function carte(a, src, opts = {}) {
   info += `<tr><td>Publié le</td><td>${esc(dateFr(a.publie))}</td></tr>`;
   info += `<tr><td>Date limite</td><td>${a.ancienne_limite ? `<span style="color:#999;text-decoration:line-through">${esc(dateFr(a.ancienne_limite))}</span> &rarr; ` : ""}<b>${esc(dateFr(a.limite) + heure(a.limite))}</b></td></tr>`;
   if (opts.jour) info += `<tr><td>Reçu le</td><td><a href="#${COURT(src)}/j=${a.jour}">${esc(dateFr(a.jour, true))}</a></td></tr>`;
-  return `<div class="carte${co}${a.prio ? " prio" : ""}${on ? " interesse" : ""}${n !== null && n < 0 ? " ferme" : ""}" data-cle="${esc(cle)}">
+  return `<div class="carte${co}${a.prio ? " prio" : ""}${st ? " st-" + st : ""}${n !== null && n < 0 ? " ferme" : ""}" data-cle="${esc(cle)}">
+    ${opts.num ? `<span class="badge num">Avis ${opts.num} / ${opts.total}</span>` : ""}
     ${a.prio ? `<span class="badge prio">&#127973; PRIORITAIRE · hôpital de circonscription</span>` : ""}
     ${a.reporte ? `<span class="badge rep">&#128257; Délai reporté</span>` : ""}
-    ${opts.famille ? `<span class="badge fam">${src === "ao" ? "&#128203; Appel d'offres" : "&#9889; Consultation"} · ${esc(a.famille)}</span>` : ""}
+    ${a.famille && !a.reporte ? `<span class="badge fam">${opts.type ? (src === "ao" ? "&#128203; Appel d'offres · " : "&#9889; Consultation · ") : ""}${esc(a.famille)}</span>` : ""}
     <div class="lab">${src === "ao" ? "N° A.O" : "N° consultation"}</div>
     <div class="no"><span>${esc(a.no)}</span><button class="copier" data-copier="${esc(a.no)}">Copier</button></div>
     <div class="objet">${esc(objet)}</div>
@@ -208,39 +228,43 @@ function carte(a, src, opts = {}) {
     <div class="bas">
       ${pastilleDelai(n)}
       <a class="fiche" href="${esc(a.lien)}" target="_blank" rel="noopener">Voir la fiche sur TUNEPS &rarr;</a>
-      <label class="interet${on ? " on" : ""}"><input type="checkbox" data-interet="${esc(cle)}"${on ? " checked" : ""}> Intéressé</label>
     </div>
+    <div class="etats">${Object.entries(ETATS).map(([k, t]) =>
+      `<button class="etat ${k}${st === k ? " on" : ""}" data-etat="${k}" data-pour="${esc(cle)}">${st === k ? "&#10003; " : ""}${t}</button>`).join("")}</div>
   </div>`;
 }
 
+function trier(liste) {   // hôpitaux de circonscription en tête, puis du plus urgent au moins urgent
+  return liste.sort((x, y) => (y.prio ? 1 : 0) - (x.prio ? 1 : 0) || (x.limite || "").localeCompare(y.limite || ""));
+}
 function blocSource(liste, src) {
   if (!liste || !liste.length) return "";
   const co = src !== "ao" ? " co" : "";
-  let h = `<h2 class="sec${src === "ao" ? " ao" : " co"}">${src === "ao" ? "&#128203; Appels d'offres" : "&#9889; Consultations"} (${liste.length})</h2>`;
-  const prio = liste.filter(a => a.prio).sort((x, y) => (x.limite || "").localeCompare(y.limite || ""));
-  if (prio.length) h += `<h3 class="fam${co}">&#127973; Hôpitaux de circonscription – prioritaires (${prio.length})</h3>` + prio.map(a => carte(a, src)).join("");
-  const familles = [];
-  for (const a of liste.filter(a => !a.prio)) {
-    let f = familles.find(x => x[0] === a.famille);
-    if (!f) familles.push(f = [a.famille, []]);
-    f[1].push(a);
-  }
-  for (const [f, l] of familles) {
-    l.sort((x, y) => (x.limite || "").localeCompare(y.limite || ""));
-    h += `<h3 class="fam${co}">${esc(f)} (${l.length})</h3>` + l.map(a => carte(a, src)).join("");
-  }
+  const visibles = trier(liste.filter(a => Interets.statut(Interets.cle(src, a.no)) !== "exclu"));
+  const masques = liste.length - visibles.length;
+  let h = `<h2 class="sec${src === "ao" ? " ao" : " co"}">${src === "ao" ? "&#128203; Appels d'offres" : "&#9889; Consultations"} (${visibles.length})</h2>`;
+  if (masques) h += `<div class="masques">${masques} avis exclu${masques > 1 ? "s" : ""} masqué${masques > 1 ? "s" : ""} (voir l'onglet « Exclus »)</div>`;
+  const nbPrio = visibles.filter(a => a.prio).length;
+  visibles.forEach((a, i) => {
+    if (i === 0 && a.prio) h += `<h3 class="fam${co}">&#127973; Hôpitaux de circonscription – prioritaires (${nbPrio})</h3>`;
+    if (!a.prio && (i === 0 || visibles[i - 1].prio))
+      h += `<h3 class="fam${co}">&#9203; ${nbPrio ? "Autres avis" : "Avis"} – du plus urgent au moins urgent (${visibles.length - nbPrio})</h3>`;
+    h += carte(a, src, {num: i + 1, total: visibles.length});
+  });
   return h;
 }
 
 // ---------- vues
 function nav(id) {
-  for (const x of ["n-jours", "n-suivis"]) $("#" + x).classList.toggle("on", x === id);
+  for (const x of ["n-jours", "n-suivis", "n-postules", "n-exclus"]) $("#" + x).classList.toggle("on", x === id);
   const c = COURT(SRC);
   document.body.classList.toggle("co", c === "co");
   $("#o-ao").classList.toggle("on", c === "ao");
   $("#o-co").classList.toggle("on", c === "co");
   $("#n-jours").href = "#" + c;
   $("#n-suivis").href = "#" + c + "/suivis";
+  $("#n-postules").href = "#" + c + "/postules";
+  $("#n-exclus").href = "#" + c + "/exclus";
   $("#titre").textContent = "Historique des " + NOM[SRC];
   $("#recherche").placeholder = SRC === "ao" ? "Rechercher un appel d'offres : N°, produit, acheteur…"
                                              : "Rechercher une consultation : N°, produit, acheteur…";
@@ -270,19 +294,33 @@ async function vueJour(d) {
 }
 
 let filtreSuivis = "ouverts";
-async function vueSuivis() {
-  nav("n-suivis");
-  let liste = (await tousLesAvis()).filter(a => Interets.set.has(Interets.cle(a.src, a.no)));
+async function vueSuivis(statut) {
+  nav(statut === "suivi" ? "n-suivis" : "n-postules");
+  const nom = SRC === "ao" ? "Appels d'offres" : "Consultations";
+  let liste = (await tousLesAvis()).filter(a => Interets.statut(Interets.cle(a.src, a.no)) === statut);
   const nb = liste.length;
   if (filtreSuivis === "ouverts") liste = liste.filter(a => (restants(a.limite) ?? 0) >= 0);
-  liste.sort((x, y) => (x.limite || "").localeCompare(y.limite || ""));
-  return `<div style="font-size:22px;font-weight:bold;margin:4px 2px">&#11088; ${SRC === "ao" ? "Appels d'offres" : "Consultations"} suivis (${nb})</div>
+  trier(liste);
+  const titre = statut === "suivi" ? `&#11088; ${nom} suivis` : `&#9989; ${nom} – déjà postulé`;
+  const aide = statut === "suivi" ? "Cliquez « Suivre » sur un avis pour le retrouver ici." : "Cliquez « Déjà postulé » sur un avis pour le retrouver ici.";
+  return `<div style="font-size:22px;font-weight:bold;margin:4px 2px">${titre} (${nb})</div>
     <div class="filtres">
       <button data-filtre="ouverts" class="${filtreSuivis === "ouverts" ? "on" : ""}">Encore ouverts</button>
       <button data-filtre="tous" class="${filtreSuivis === "tous" ? "on" : ""}">Tous, y compris clôturés</button>
     </div>
-    ${liste.length ? liste.map(a => carte(a, a.src, {famille: true, jour: true})).join("")
-      : `<div class="vide">Aucun${SRC === "ao" ? " appel d'offres suivi" : "e consultation suivie"}${filtreSuivis === "ouverts" && nb ? " encore ouvert" : ""}. Cochez « Intéressé » sur un avis pour le retrouver ici.</div>`}` + note();
+    ${liste.length ? liste.map((a, i) => carte(a, a.src, {jour: true, num: i + 1, total: liste.length})).join("")
+      : `<div class="vide">Aucun avis ici${filtreSuivis === "ouverts" && nb ? " encore ouvert" : ""}. ${aide}</div>`}` + note();
+}
+
+async function vueExclus() {     // une seule liste : appels d'offres et consultations, le dernier exclu en haut
+  nav("n-exclus");
+  const liste = (await tousLesAvis(["ao", "consultation"])).filter(a => Interets.statut(Interets.cle(a.src, a.no)) === "exclu");
+  const maj = a => (Interets.map.get(Interets.cle(a.src, a.no)) || {}).maj || "";
+  liste.sort((x, y) => maj(y).localeCompare(maj(x)));
+  return `<div style="font-size:22px;font-weight:bold;margin:4px 2px">&#10006; Avis exclus (${liste.length})</div>
+    <div class="masques">Appels d'offres et consultations ensemble. Ces avis servent de référence pour affiner les filtres de la veille. Cliquez de nouveau sur « Exclure » pour annuler.</div>
+    ${liste.length ? liste.map(a => carte(a, a.src, {jour: true, type: true})).join("")
+      : `<div class="vide">Aucun avis exclu.</div>`}` + note();
 }
 
 async function vueRecherche(q) {
@@ -294,14 +332,14 @@ async function vueRecherche(q) {
     return mots.every(m => t.includes(m));
   });
   return `<div style="font-size:20px;font-weight:bold;margin:4px 2px 10px">&#128269; ${liste.length} résultat${liste.length > 1 ? "s" : ""} pour « ${esc(q)} »</div>
-    ${liste.slice(0, 200).map(a => carte(a, a.src, {famille: true, jour: true})).join("") || `<div class="vide">Aucun${SRC === "ao" ? " appel d'offres trouvé" : "e consultation trouvée"}.</div>`}`;
+    ${liste.slice(0, 200).map(a => carte(a, a.src, {jour: true})).join("") || `<div class="vide">Aucun${SRC === "ao" ? " appel d'offres trouvé" : "e consultation trouvée"}.</div>`}`;
 }
 
 function note() {
   return `<div class="note">${Interets.partage && !Interets.erreur
-    ? "Les cases « Intéressé » sont partagées entre le téléphone et l'ordinateur."
-    : Interets.erreur ? "&#9888; Base des cases « Intéressé » injoignable : cases enregistrées sur cet appareil seulement."
-    : "Les cases « Intéressé » sont enregistrées sur cet appareil."}</div>`;
+    ? "Les choix Suivre / Déjà postulé / Exclure sont partagés entre le téléphone et l'ordinateur."
+    : Interets.erreur ? "&#9888; Base partagée injoignable : choix enregistrés sur cet appareil seulement."
+    : "Les choix sont enregistrés sur cet appareil."}</div>`;
 }
 
 async function afficher() {
@@ -313,24 +351,14 @@ async function afficher() {
   let html;
   if (q.length >= 2) html = await vueRecherche(q);
   else if (h.startsWith("j=")) html = await vueJour(h.slice(2));
-  else if (h === "suivis") html = await vueSuivis();
+  else if (h === "suivis") html = await vueSuivis("suivi");
+  else if (h === "postules") html = await vueSuivis("postule");
+  else if (h === "exclus") html = await vueExclus();
   else html = await vueAccueil();
   $("#vue").innerHTML = html;
 }
 
 // ---------- événements
-document.addEventListener("change", async e => {
-  const cle = e.target.dataset && e.target.dataset.interet;
-  if (!cle) return;
-  const on = e.target.checked;
-  const ok = await Interets.basculer(cle, on);
-  if (!ok) { e.target.checked = !on; Interets.set[on ? "delete" : "add"](cle); return; }
-  document.querySelectorAll(`[data-cle="${CSS.escape(cle)}"]`).forEach(c => {
-    c.classList.toggle("interesse", on);
-    c.querySelector(".interet").classList.toggle("on", on);
-    c.querySelector("input[data-interet]").checked = on;
-  });
-});
 document.addEventListener("click", e => {
   const no = e.target.dataset && e.target.dataset.copier;
   if (no) {
@@ -338,6 +366,16 @@ document.addEventListener("click", e => {
   }
   const f = e.target.dataset && e.target.dataset.filtre;
   if (f) { filtreSuivis = f; afficher(); }
+  const btn = e.target.closest && e.target.closest("[data-etat]");
+  if (btn) {
+    const cle = btn.dataset.pour, k = btn.dataset.etat;
+    const nouveau = Interets.statut(cle) === k ? "" : k;   // re-cliquer = annuler
+    btn.disabled = true;
+    Interets.definir(cle, nouveau).then(ok => {
+      btn.disabled = false;
+      if (ok) { const y = scrollY; afficher().then(() => scrollTo(0, y)); }
+    });
+  }
 });
 let minuterie;
 $("#recherche").addEventListener("input", () => { clearTimeout(minuterie); minuterie = setTimeout(afficher, 300); });
