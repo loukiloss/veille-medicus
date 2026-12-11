@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Suivre cet avis · Veille TUNEPS</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:rgba(40,40,36,.55);font-family:Arial,Helvetica,sans-serif;color:#222}
+  .popup{background:#fff;border-radius:14px;max-width:380px;width:88%;padding:26px 22px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.3);border-top:8px solid #EFC020}
+  .icone{font-size:46px;line-height:1}
+  .titre{font-size:20px;font-weight:bold;margin:12px 0 6px}
+  .no{display:inline-block;font-family:'Courier New',Consolas,monospace;font-size:19px;font-weight:bold;letter-spacing:1px;background:#EFC020;padding:5px 12px;border-radius:6px;margin:6px 0 12px}
+  .texte{color:#555;font-size:15px;line-height:1.5}
+  .boutons{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+  a,button{font-size:15px;font-weight:bold;padding:12px;border-radius:8px;text-decoration:none;border:0;cursor:pointer}
+  .principal{background:#6B6A5E;color:#fff}
+  .secondaire{background:#EEE;color:#333}
+  .petit{font-size:13px;color:#888;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="popup" id="popup">
+  <div class="icone">&#9203;</div>
+  <div class="titre">Enregistrement…</div>
+</div>
+<script src="config.js?v=2"></script>
+<script>
+const p = new URLSearchParams(location.search);
+const cle = p.get("c") || "";
+const no = cle.split(":")[1] || "";
+const consultation = cle.startsWith("consultation:");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const CFG = window.VEILLE || {};
+
+function afficher(icone, titre, texte) {
+  document.getElementById("popup").innerHTML = `
+    <div class="icone">${icone}</div>
+    <div class="titre">${titre}</div>
+    ${no ? `<div class="no">${esc(no)}</div>` : ""}
+    <div class="texte">${texte}</div>
+    <div class="boutons">
+      <a class="principal" href="./#suivis">&#11088; Voir tous mes avis suivis</a>
+      <button class="secondaire" onclick="window.close(); document.querySelector('.petit').style.display='block'">Fermer</button>
+    </div>
+    <div class="petit" style="display:none">Vous pouvez fermer cet onglet et revenir à l'e-mail.</div>`;
+}
+
+(async () => {
+  if (!/^(ao|consultation):[\w-]+$/.test(cle)) {
+    afficher("&#9888;&#65039;", "Lien incomplet", "Cet avis n'a pas pu être identifié.");
+    return;
+  }
+  try {
+    const r = await fetch(CFG.supabaseUrl + "/rest/v1/interets", {
+      method: "POST",
+      headers: {apikey: CFG.supabaseKey, "Content-Type": "application/json", Prefer: "resolution=merge-duplicates"},
+      body: JSON.stringify({cle})
+    });
+    if (!r.ok) throw new Error(r.status);
+    afficher("&#9989;", "Avis ajouté à vos avis suivis",
+      `${consultation ? "Cette consultation" : "Cet appel d'offres"} apparaît maintenant dans « Avis suivis », sur le téléphone comme sur l'ordinateur.`);
+  } catch (e) {
+    afficher("&#9888;&#65039;", "Non enregistré", "Vérifiez la connexion internet, puis cliquez de nouveau sur le bouton dans l'e-mail.");
+  }
+})();
+</script>
+</body>
+</html>
