@@ -93,7 +93,7 @@ const Interets = {
   set: new Set(),
   partage: !!(CFG.supabaseUrl && CFG.supabaseKey),
   cle: (src, no) => src + ":" + no,
-  entetes() { return {apikey: CFG.supabaseKey, Authorization: "Bearer " + CFG.supabaseKey, "Content-Type": "application/json"}; },
+  entetes() { return {apikey: CFG.supabaseKey, "Content-Type": "application/json"}; },
   async charger() {
     if (this.partage) {
       try {
