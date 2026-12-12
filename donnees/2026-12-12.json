@@ -1,0 +1,487 @@
+{
+"ao": [
+{
+"no": "20261200752",
+"famille": "Laboratoire",
+"objet": "Réactifs pour l’unité microbiologie Et bactériologie avec la procédure simplifiée",
+"objet_ar": "Réactifs pour l’unité microbiologie Et bactériologie avec la procédure simplifiée",
+"acheteur": "Hôpital Ibn Eljazzar de Kairouan",
+"publie": "2026-12-11 11:58:23.314439",
+"limite": "2027-01-14 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141419/20261200752",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261203040",
+"famille": "Imagerie",
+"objet": "Fourniture et pose d’afficheur pour table fixe de radiologie",
+"objet_ar": "Fourniture et pose d’afficheur pour table fixe de radiologie",
+"acheteur": "Hôpital Universitaire Med Taher Maamouri de Nabeul",
+"publie": "2026-12-11 11:23:09.17983",
+"limite": "2026-12-15 15:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres matériels",
+"budget": 3000.0,
+"lots": [
+"Fourniture et pose d’afficheur pour table fixe de radiologie"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384994/S20261203040",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202265",
+"famille": "Mobilier hospitalier",
+"objet": "Achat de fauteuils",
+"objet_ar": "Achat de fauteuils",
+"acheteur": "Centre Informatique du Ministère de la Santé",
+"publie": "2026-12-08 12:13:22.645249",
+"limite": "2026-12-14 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 5000.0,
+"lots": [
+"Achat de fauteuils"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384118/S20261202265",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203034",
+"famille": "Mobilier hospitalier",
+"objet": "MATELAS ANTI-ESCARRES",
+"objet_ar": "MATELAS ANTI-ESCARRES",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-11 11:02:27.423024",
+"limite": "2026-12-16 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"MATELAS ANTI-ESCARRES"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384985/S20261203034",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203073",
+"famille": "Mobilier hospitalier",
+"objet": "Acquisition d’un Brancard pour ambulance",
+"objet_ar": "Acquisition d’un Brancard pour ambulance",
+"acheteur": "Hôpital chebba",
+"publie": "2026-12-11 13:00:12.608607",
+"limite": "2026-12-19 08:57:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"Acquisition d’un Brancard pour ambulance"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385035/S20261203073",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202972",
+"famille": "Bloc opératoire / Instruments",
+"objet": "Acquisition de produits de nettoyage et de désinfection ainsi que de sacs en plastique de différentes dimensions",
+"objet_ar": "اقتناء مواد وأدوات التنظيف والتعقيم وأكياس بلاستيكية مختلفة الأحجام",
+"acheteur": "Hopital de circonscription de REGUEB",
+"publie": "2026-12-11 10:31:02.912838",
+"limite": "2026-12-25 10:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 30400.0,
+"lots": [
+"اقتناء مواد التنظيف والتعقيم وأكياس بلاستيكية مختلفة الأحجام",
+"اقتناء مواد التنظيف والتعقيم وأكياس بلاستيكية مختلفة الأحجام",
+"اقتناء مواد التنظيف والتعقيم وأكياس بلاستيكية مختلفة الأحجام",
+"اقتناء مواد التنظيف والتعقيم وأكياس بلاستيكية مختلفة الأحجام",
+"اقتناء مواد التنظيف والتعقيم وأكياس بلاستيكية مختلفة الأحجام",
+"اقتناء مواد التنظيف والتعقيم وأكياس بلاستيكية مختلفة الأحجام"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384922/S20261202972",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203088",
+"famille": "Consommables médicaux",
+"objet": "Achat consommables labo",
+"objet_ar": "اقتناء مستلزمات مخبرية",
+"acheteur": "Hôpital Régional de Msaken",
+"publie": "2026-12-11 14:31:49.92211",
+"limite": "2026-12-15 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 600.0,
+"lots": [
+"Tube à héparinate de lithium — Tube à héparinate de lithium Qté = 6000"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385052/S20261203088",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203053",
+"famille": "Consommables médicaux",
+"objet": "achat accessoires médicaux à usage unique",
+"objet_ar": "اقتناء لوازم طبية",
+"acheteur": "المستشفى المحلي بالوسلاتية",
+"publie": "2026-12-11 11:45:16.981448",
+"limite": "2026-12-25 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 50000.0,
+"lots": [
+"masques,sondes et gants — 26 articles",
+"divers accessoires avec et sans AMC — 58 ARTICLES",
+"ACCESSOIRES MATERNITES ET DENTAIRES AVEC AMC — 33 ARTICLES"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385011/S20261203053",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203159",
+"famille": "Consommables médicaux",
+"objet": "لوازم طبية",
+"objet_ar": "لوازم طبية",
+"acheteur": "Hôpital de circonscription de Meknassy",
+"publie": "2026-12-11 19:12:40.581909",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 50000.0,
+"lots": [
+"لوازم طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385129/S20261203159",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261202402",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition de produits d'entretien et d'articles sanitaires",
+"objet_ar": "اقتناء مواد الصيّانة و مواد صحيّة",
+"acheteur": "Ministère des Affaires de la Femme et de la Famille",
+"publie": "2026-12-08 15:53:07.411475",
+"limite": "2026-12-14 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 16665.95,
+"lots": [
+"Produits d'entretien",
+"Matériaux sanitaire"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384267/S20261202402",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203123",
+"famille": "Hygiène / Désinfection",
+"objet": "Consultation pour l'acquisition d'équipement d'hygiène : conteneurs pour la 2eme foois",
+"objet_ar": "استشارة اقتناء معدات النظافة حاويات للمرة الثانية",
+"acheteur": "Commune d’Utique",
+"publie": "2026-12-11 15:59:45.5793",
+"limite": "2026-12-17 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 11000.0,
+"lots": [
+"استشارة اقتناء معدات النظافة حاويات"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385092/S20261203123",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202958",
+"famille": "Hygiène / Désinfection",
+"objet": "consultation n°179/مواد تنظيف",
+"objet_ar": "consultation n°179/مواد تنظيف",
+"acheteur": "Prison Borjerroumi",
+"publie": "2026-12-11 14:49:17.665545",
+"limite": "2026-12-18 08:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 150000.0,
+"lots": [
+"consultation n°179/مواد تنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385060/S20261202958",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203097",
+"famille": "Hygiène / Désinfection",
+"objet": "Fourniture de produits d'entretien",
+"objet_ar": "إقناء مواد تنظيف",
+"acheteur": "Centre National de l’Informatique",
+"publie": "2026-12-11 15:04:27.92324",
+"limite": "2026-12-21 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 7233.57,
+"lots": [
+"Raclette pour les sols — 50",
+"Sacs poubelles GM — 500",
+"Air fraiche parfumé — 150",
+"chamoisine jaune — 100",
+"Gel pour main 5L — 30",
+"Bidon Désodorisant Pour Sols 5L — 120",
+"Bidon Dinol 5L — 120",
+"Bidon Javel 5L — 120",
+"Distributeur ( mouchoir) — 200",
+"Papier hygiénique — 300",
+"Flitox 500ml — 30",
+"Nettoyant vitre — 60",
+"Manche balai longue 1.5m — 10",
+"Balai — 50",
+"Chamoisine coton — 200",
+"détartrant WC 500 ml — 100",
+"Serpillère en coton PM — 300",
+"Gants pour ménage — 50",
+"Jex carré — 300"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385065/S20261203097",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203091",
+"famille": "Hygiène / Désinfection",
+"objet": "إقتناء مواد تنظيف (قسط وحيد)",
+"objet_ar": "إقتناء مواد تنظيف (قسط وحيد)",
+"acheteur": "Commune de Messadine",
+"publie": "2026-12-11 14:36:13.122187",
+"limite": "2026-12-21 10:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 2000.0,
+"lots": [
+"إقتناء مواد تنظيف (قسط وحيد)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385056/S20261203091",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202531",
+"famille": "Hygiène / Désinfection",
+"objet": "نفقات التنظيف (مواد التنظيف)",
+"objet_ar": "نفقات التنظيف (مواد التنظيف)",
+"acheteur": "Hôpital De Circonscription Bechir Bennaceur Ben Aoun",
+"publie": "2026-12-09 11:42:09.976485",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"نفقات التنظيف (مواد التنظيف)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384419/S20261202531",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203133",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition des articles d'hygiène pour prison BELLI",
+"objet_ar": "اقتناء معدات صحية لفائدة سجن بلي",
+"acheteur": "Prison de Belli",
+"publie": "2026-12-11 16:14:17.436802",
+"limite": "2026-12-25 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Acquisition des articles d'hygiène pour prison BELLI"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385102/S20261203133",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202957",
+"famille": "Dentaire",
+"objet": "acquisition accessoires dentaire",
+"objet_ar": "acquisition accessoires dentaire",
+"acheteur": "Hopital Ettadhamen",
+"publie": "2026-12-11 09:46:53.443419",
+"limite": "2026-12-14 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"acquisition accessoires dentaire"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384906/S20261202957",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202316",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "Acquisition dispositifs médicaux.",
+"objet_ar": "Acquisition dispositifs médicaux.",
+"acheteur": "Centre de Maternité et de Néonatalogie",
+"publie": "2026-12-08 14:27:56.596802",
+"limite": "2026-12-14 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 38040.0,
+"lots": [
+"PLATEAU COMPLET POUR EXSANGUINO -TRANSFUSION",
+"AIGUILLE D’AMNIOCENTHESE G 20 L150MM",
+"ENDOCATCH",
+"CANULE DE GUEDEL N°3",
+"COMBICATH",
+"TUBULURE POUR POMPE DE PERFUSION",
+"MASQUE A 02 AEROSOL NEONATAL",
+"SAC A URINE ADULTE STERILE 2L AVEC ROBINET"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384178/S20261202316",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202966",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "Acquisition des accessoires et des matériels médicales - Complement",
+"objet_ar": "Acquisition des accessoires et des matériels médicales - Complement",
+"acheteur": "Centre de greffe de Moelle osseuse",
+"publie": "2026-12-11 10:18:02.43867",
+"limite": "2026-12-21 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 10000.0,
+"lots": [
+"Acquisition des accessoires et des matériels médicales - Complement"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384915/S20261202966",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203131",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "Acquisition des équipements médicales pour prison Belli",
+"objet_ar": "اقتناء تجهيزات طبية لفائدة سجن بلي",
+"acheteur": "Prison de Belli",
+"publie": "2026-12-11 16:12:15.231257",
+"limite": "2026-12-25 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Acquisition des équipements médicales pour prison Belli"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385100/S20261203131",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202262",
+"famille": "Chaussures / Tenues médicales",
+"objet": "C44-3-2026 HABILLEMENT OUVRIERS ET AGENT D'ACCUIEL 2026",
+"objet_ar": "C44-3-2026 HABILLEMENT OUVRIERS ET AGENT D'ACCUIEL 2026",
+"acheteur": "Hôpital régional de Tozeur",
+"publie": "2026-12-09 11:33:06.673455",
+"limite": "2026-12-18 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Habillement",
+"budget": 35000.0,
+"lots": [
+"C44-3-2026 HABILLEMENT OUVRIERS ET AGENT D'ACCUIEL 2026"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384413/S20261202262",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261202207",
+"famille": "Autres avis médicaux",
+"objet": "تغذية المرضى وأعوان الاستمرار بالمستشفى المحلي بالكريب",
+"objet_ar": "تغذية المرضى وأعوان الاستمرار بالمستشفى المحلي بالكريب",
+"acheteur": "Hôpital de circonscription du Krib",
+"publie": "2026-12-08 10:24:23.288555",
+"limite": "2026-12-14 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"تغذية المرضى وأعوان الاستمرار بالمستشفى المحلي بالكريب"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384054/S20261202207",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203048",
+"famille": "Autres avis médicaux",
+"objet": "ACQUISITION DE BALANCE IMPÉDANCEMÈTRE PROFESSIONNELLE À USAGE MÉDICAL AU PROFIT DE LA PRESIDENCE DE LA REPUBLIQUE",
+"objet_ar": "اقتناء آلة قياس طبية من الصنف المهني لفائدة رئـاسة الجمهورية بعنوان سنة 2026",
+"acheteur": "Présidence de la République",
+"publie": "2026-12-11 11:32:46.030454",
+"limite": "2026-12-21 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 45000.0,
+"lots": [
+"BALANCE IMPÉDANCEMÈTRE PROFESSIONNELLE À USAGE MÉDICAL"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385004/S20261203048",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203160",
+"famille": "Autres avis médicaux",
+"objet": "مواد الكيميائية الطبية",
+"objet_ar": "مواد الكيميائية الطبية",
+"acheteur": "Hôpital de circonscription de Meknassy",
+"publie": "2026-12-11 19:19:38.326976",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 5000.0,
+"lots": [
+"مواد الكيميائية الطبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385130/S20261203160",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261202737",
+"famille": "Délais reportés",
+"objet": "اقتناء أفلام الأشعة",
+"objet_ar": "اقتناء أفلام الأشعة",
+"acheteur": "المستشفى الجهوي بمنزل تميم",
+"publie": "2026-12-10 10:02:29.425482",
+"limite": "2026-12-14 09:30:00.0",
+"ancienne_limite": "2026-12-12 09:30:00.0",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 4340.0,
+"lots": [
+"اقتناء أفلام الأشعة — أفلام الأشعة"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384645/S20261202737",
+"prio": false,
+"reporte": true
+}
+]
+}
