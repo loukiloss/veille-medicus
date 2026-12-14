@@ -1,0 +1,276 @@
+{
+"ao": [
+{
+"no": "20261200788",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "Acquisition des accessoires pharmaceutiques pour l'année 2027",
+"objet_ar": "التزود بالمستلزمات الطبية لسنة 2027",
+"acheteur": "Hôpital Régional Sadok Mkaddem de Djerba",
+"publie": "2026-12-14 08:54:21.470312",
+"limite": "2027-01-18 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141461/20261200788",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261203170",
+"famille": "Oxygénothérapie / Aspiration",
+"objet": "Caoutchouc d'aspiration en silicone multi usage",
+"objet_ar": "Caoutchouc d'aspiration en silicone multi usage",
+"acheteur": "Hôpital Charles Nicolle de Tunis",
+"publie": "2026-12-12 10:12:33.479235",
+"limite": "2026-12-21 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 7000.0,
+"lots": [
+"Caoutchouc d'aspiration en silicone multi usage de calibre 8mm",
+"Caoutchouc d'aspiration en silicone multi usage de calibre 10mm",
+"Caoutchouc d'aspiration en silicone multi usage de calibre 12mm"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385142/S20261203170",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203168",
+"famille": "Monitoring / Électromédical",
+"objet": "Appareil ECG 12 pistes + Autoclave de paillasse",
+"objet_ar": "Appareil ECG 12 pistes + Autoclave de paillasse",
+"acheteur": "Hôpital Habib Bourguiba Sfax",
+"publie": "2026-12-12 09:57:16.17848",
+"limite": "2026-12-18 18:55:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 10000.0,
+"lots": [
+"Appareil ECG 12 pistes",
+"Autoclave de paillasse"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385140/S20261203168",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203191",
+"famille": "Cardiologie",
+"objet": "Acquisition consommable et matériels de cathétérisme",
+"objet_ar": "إقتناء مواد و أدوات قسطرة",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-12 11:54:47.656342",
+"limite": "2026-12-18 10:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 71210.0,
+"lots": [
+"Sonde diagnostic Mammaire interne/5 f — QTE 05",
+"Sonde diagnostic JL4/5f — QTE 50",
+"Sonde diagnostic JL3.5/5f — QTE 50",
+"Cathéter de thrombo-aspiration — QTE 2",
+"Lasso avec anneau de 20 mm dans une gaine mobile permettant de fermer l’anneau du lasso — QTE 03",
+"Sonde diagnostic JL3.5/5f — QTE 250",
+"Sonde diagnostic JR4/5f — QTE 250",
+"Guide hydrophile 0.035 1.5m droit — QTE 10",
+"Stent coronaire actif à drogue de type LIMUS de Diamètre 3.5 et Longueur 24 ou 9 à 28 mm avec un pouvoir de sur expansion avec approbation FDA ou HAS — QTE 01",
+"Désilet artériel Radial 6f + aiguille +guide droit 0.18’’ ou 0.21’’ de longueur de7 à 11cm) — QTE 250",
+"Guide coronaire standard support modérée offrant une bonne réponse au torque 0.6gr ≤ tipload ≤ 1gr avec longueur ≤ 2 m — QTE 100",
+"Rampe de coro à 2 voies : Verrouillage luer lock OU adaptateur rotative orientation ON et manipulation ON/OFF — QTE 250",
+"Sonde diagnostic Multipurpose 5 F — QTE 10"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385166/S20261203191",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203220",
+"famille": "Néonatologie / Maternité",
+"objet": "Acquisition en urgence des kits de dérivation interne non programmables de taille néonatale",
+"objet_ar": "Acquisition en urgence des kits de dérivation interne non programmables de taille néonatale",
+"acheteur": "Hôpital Fattouma Bourguiba de Monastir",
+"publie": "2026-12-12 13:51:04.636503",
+"limite": "2026-12-15 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 15000.0,
+"lots": [
+"Acquisition en urgence des kits de dérivation interne non programmables de taille néonatale"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385200/S20261203220",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203221",
+"famille": "Consommables médicaux",
+"objet": "acquisition de fournitures medicales",
+"objet_ar": "شراء لوازم طبية",
+"acheteur": "Hôpital de Circonscription Makther",
+"publie": "2026-12-12 14:16:44.894986",
+"limite": "2027-01-05 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"شراء لوازم طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385205/S20261203221",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203210",
+"famille": "Laboratoire",
+"objet": "اقتناء كواثف طبية لقسم المخبر لفائدة المستشفى الجهوي بقبلي",
+"objet_ar": "اقتناء كواثف طبية لقسم المخبر لفائدة المستشفى الجهوي بقبلي",
+"acheteur": "Hôpital régional de kébili",
+"publie": "2026-12-12 13:02:30.600144",
+"limite": "2026-12-21 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"اقتناء كواثف طبية لقسم المخبر لفائدة المستشفى الجهوي بقبلي"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385186/S20261203210",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203207",
+"famille": "Laboratoire",
+"objet": "اقتـــناء حاجيات المستشفى الجهوي بنفطة من لوازم قسم المخبر لسنة 2027.",
+"objet_ar": "اقتـــناء حاجيات المستشفى الجهوي بنفطة من لوازم قسم المخبر لسنة 2027.",
+"acheteur": "Hôpital Régional de Nefta",
+"publie": "2026-12-12 12:35:50.307957",
+"limite": "2027-01-04 08:34:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 15000.0,
+"lots": [
+"اقتـــناء حاجيات المستشفى الجهوي بنفطة من لوازم قسم المخبر لسنة 2027."
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385183/S20261203207",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203205",
+"famille": "Laboratoire",
+"objet": "استشارة لوازم وكواشف التحاليل الطبية لسنة2027",
+"objet_ar": "استشارة لوازم وكواشف التحاليل الطبية لسنة2027",
+"acheteur": "Hôpital de circonscription de Nefza",
+"publie": "2026-12-12 12:33:52.612182",
+"limite": "2027-01-04 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"استشارة لوازم وكواشف التحاليل الطبية لسنة2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385180/S20261203205",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203225",
+"famille": "Laboratoire",
+"objet": "acquisition des fournitures de laboratoire",
+"objet_ar": "شراء لوازم المخبر",
+"acheteur": "Hôpital de Circonscription Makther",
+"publie": "2026-12-12 14:48:21.457317",
+"limite": "2027-01-05 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"consommable",
+"biochimie",
+"himmatologie",
+"immunochromatographique",
+"ionogramme",
+"coagulomètre"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385209/S20261203225",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203223",
+"famille": "Hygiène / Désinfection",
+"objet": "acquisition de produit de nettoyage",
+"objet_ar": "شراء مواد تنظيف",
+"acheteur": "Hôpital de Circonscription Makther",
+"publie": "2026-12-12 14:29:37.716151",
+"limite": "2027-01-05 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres matériels",
+"budget": 0,
+"lots": [
+"شراء مواد تنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385207/S20261203223",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203213",
+"famille": "Dentaire",
+"objet": "achat despositifs/ service medicine dentaire",
+"objet_ar": "شراء لوازم طب السنان",
+"acheteur": "Hopital Régional de Jammel",
+"publie": "2026-12-12 13:02:27.337277",
+"limite": "2026-12-16 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"achat des despositifs / medicine dentaire"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385189/S20261203213",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203222",
+"famille": "Dentaire",
+"objet": "acquisition de materiel dentaire",
+"objet_ar": "شراء معدات طب الاسنان",
+"acheteur": "Hôpital de Circonscription Makther",
+"publie": "2026-12-12 14:25:28.980076",
+"limite": "2027-01-05 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"شراء معدات طب الاسنان"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385206/S20261203222",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203228",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "« Acquisition des dispositifs médicaux»",
+"objet_ar": "« Acquisition des dispositifs médicaux»",
+"acheteur": "Hôpital d’Enfants",
+"publie": "2026-12-12 21:29:55.205038",
+"limite": "2026-12-21 10:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"« Acquisition des dispositifs médicaux»"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385212/S20261203228",
+"prio": false,
+"reporte": false
+}
+]
+}
