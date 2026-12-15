@@ -1,0 +1,363 @@
+{
+"ao": [
+{
+"no": "20261200812",
+"famille": "Hémodialyse",
+"objet": "التزود بمواد ومعدات لتصفية الدم بالكلى الاصتناعية",
+"objet_ar": "التزود بمواد ومعدات لتصفية الدم بالكلى الاصتناعية",
+"acheteur": "Hopital régional de béja",
+"publie": "2026-12-14 11:36:09.168457",
+"limite": "2027-01-20 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141479/20261200812",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261200822",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "اقتناء معدات وتجهيزات طبية أو شبه طبية ومعدات التأهيل الوظيفي",
+"objet_ar": "اقتناء معدات وتجهيزات طبية أو شبه طبية ومعدات التأهيل الوظيفي",
+"acheteur": "Complexe Sanitaire du Jebel El Oust",
+"publie": "2026-12-14 12:39:37.401999",
+"limite": "2027-01-12 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141489/20261200822",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261200820",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "التزود بالمستلزمات الطبية لفائدة قسم المخبر بالمستشفى الجهوي بتطاوين لسنة 2027.",
+"objet_ar": "التزود بالمستلزمات الطبية لفائدة قسم المخبر بالمستشفى الجهوي بتطاوين لسنة 2027.",
+"acheteur": "Hôpital Régional de Tataouine",
+"publie": "2026-12-14 12:15:05.96929",
+"limite": "2027-01-20 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141487/20261200820",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261101346",
+"famille": "Délais reportés",
+"objet": "Acquisition des accessoires pharmaceutiques",
+"objet_ar": "اقتناء مستلزمات صيدلية",
+"acheteur": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+"publie": "2026-11-17 09:06:31.809284",
+"limite": "2026-12-30 09:00:00.0",
+"ancienne_limite": "2026-12-19 09:00:00.0",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/139850/20261101346",
+"prio": false,
+"reporte": true
+}
+],
+"consultation": [
+{
+"no": "S20261203406",
+"famille": "Anesthésie / Réanimation",
+"objet": "Achat des circuits respiratoires pédiatriques au profit de la pharmacie interne",
+"objet_ar": "Achat des circuits respiratoires pédiatriques au profit de la pharmacie interne",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-14 16:41:12.862788",
+"limite": "2026-12-19 13:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 91318.0,
+"lots": [
+"circuit optiflow junior RT 330 — QTITE: 100",
+"Lunette pour circuit optiflow junior différentes tailles — QTITE: 150",
+"Circuit de ventilation pédiatrique RT 225 — QTITE: 100",
+"Tube nasal pour circuit CPAP — QTITE: 100",
+"Masque nasal pour CPAP différentes tailles (S,M , L et XL) — QTITE: 100",
+"Harnais pour CPAP différentes tailles (36-40-45) — QTITE: 100",
+"Circuit Fisher and paykel (AIR VO2) — QTITE: 50"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385403/S20261203406",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203239",
+"famille": "Imagerie",
+"objet": "SONDE CARDIAQUE POUR ECHOGRAPHE",
+"objet_ar": "SONDE CARDIAQUE POUR ECHOGRAPHE",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-14 09:20:48.211126",
+"limite": "2026-12-19 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"SONDE CARDIAQUE POUR ECHOGRAPHE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385223/S20261203239",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203352",
+"famille": "Néonatologie / Maternité",
+"objet": "Acquisition des dispositifs respiratoires pour service néonatalogie",
+"objet_ar": "Acquisition des dispositifs respiratoires pour service néonatalogie",
+"acheteur": "Hôpital Farhat Hached Sousse",
+"publie": "2026-12-14 13:53:33.414348",
+"limite": "2026-12-18 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 4523.73,
+"lots": [
+"Dispositifs respiratoire"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385345/S20261203352",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203311",
+"famille": "Mobilier hospitalier",
+"objet": "consultation draps de lit et taies d'oreillers2026",
+"objet_ar": "استشارة ملاحف  2026",
+"acheteur": "Hôpital de circonscription d’ennadhour",
+"publie": "2026-12-14 11:56:15.691831",
+"limite": "2026-12-24 23:50:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 3000.0,
+"lots": [
+"consultation draps de lit et taies d'oreillers2026"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385303/S20261203311",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203347",
+"famille": "Consommables médicaux",
+"objet": "FILS DE SUTURE",
+"objet_ar": "FILS DE SUTURE",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-14 13:34:41.145093",
+"limite": "2026-12-21 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"FILS DE SUTURE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385339/S20261203347",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203346",
+"famille": "Hygiène / Désinfection",
+"objet": "التزود بمواد تنظيف",
+"objet_ar": "التزود بمواد تنظيف",
+"acheteur": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+"publie": "2026-12-14 13:33:56.849163",
+"limite": "2026-12-24 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 40000.0,
+"lots": [
+"التزود بمواد تنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385338/S20261203346",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203317",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition des accessoires et produits de nettoyage",
+"objet_ar": "إقتناء مستلزمات و مواد تنظيف",
+"acheteur": "Clinique Hospitalo-universataire de médecine dentaire de monastir",
+"publie": "2026-12-14 12:23:50.667373",
+"limite": "2026-12-24 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 12662.5,
+"lots": [
+"Acquisition des accessoires et produits de nettoyage — Qté : 18 articles"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385309/S20261203317",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203342",
+"famille": "Hygiène / Désinfection",
+"objet": "produits d'entretien",
+"objet_ar": "اقتناء مواد تنظيف",
+"acheteur": "Institut de formation continue du personnel de la santé de Monastir",
+"publie": "2026-12-14 13:24:47.201917",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 1000.0,
+"lots": [
+"produits d'entretien"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385334/S20261203342",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203338",
+"famille": "Hygiène / Désinfection",
+"objet": "consultation de produit de nettoyge des locaux",
+"objet_ar": "إقتناء مواد تنظيف للمقرات الإدارية",
+"acheteur": "Commune de Rades",
+"publie": "2026-12-14 13:18:30.902497",
+"limite": "2026-12-29 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 14863.0,
+"lots": [
+"consultation de produit de nettoyge des locaux"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385330/S20261203338",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203343",
+"famille": "Hygiène / Désinfection",
+"objet": "consultation d'acquisition outillages de balayage et de proprete de la ville",
+"objet_ar": "إقتناء أدوات لكنس و تنظيف المدينة",
+"acheteur": "Commune de Rades",
+"publie": "2026-12-14 13:25:34.957965",
+"limite": "2026-12-29 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 7675.0,
+"lots": [
+"consultation d'acquisition outillages de balayage et de proprete de la ville"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385335/S20261203343",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203274",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "ACQUISION EQUIPEMENTS MEDICAUX",
+"objet_ar": "ACQUISION EQUIPEMENTS MEDICAUX",
+"acheteur": "Hôpital Habib Thameur de Tunis",
+"publie": "2026-12-14 10:53:28.969478",
+"limite": "2026-12-16 11:05:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"ACQUISION EQUIPEMENTS MEDICAUX — q 1"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385262/S20261203274",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203353",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "ACQUISITION ACCESSOIRES MEDICAUX",
+"objet_ar": "ACQUISITION ACCESSOIRES MEDICAUX",
+"acheteur": "Hôpital Habib Thameur de Tunis",
+"publie": "2026-12-14 13:51:41.079692",
+"limite": "2026-12-18 09:15:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"ACQUISITION ACCESSOIRES MEDICAUX — Q 1"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385346/S20261203353",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203276",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "MATERIELS MEDICAUX",
+"objet_ar": "MATERIELS MEDICAUX",
+"acheteur": "Hôpital De Circonscription Bechir Bennaceur Ben Aoun",
+"publie": "2026-12-14 10:59:13.718529",
+"limite": "2026-12-28 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"Lot N° 1 : Matériels médicaux",
+"Lot N° 2 : Accessoires Matériels médicaux"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385266/S20261203276",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261202250",
+"famille": "Délais reportés",
+"objet": "اقتناء مواد تنظيف -للمرة الثانية",
+"objet_ar": "اقتناء مواد تنظيف -للمرة الثانية",
+"acheteur": "Ministère de l’Enseignement Supérieur et de la Recherche Scientifique",
+"publie": "2026-12-08 11:40:46.318037",
+"limite": "2026-12-18 09:00:00.0",
+"ancienne_limite": "2026-12-17 10:00:00.0",
+"type": "Fourniture de biens",
+"budget": 17160.0,
+"lots": [
+"Eau De Javel (5l±0,25)",
+"Nettoyant Vitre",
+"Diffuseur D' Arome",
+"Brosse WC",
+"Produit Multi- Fonction",
+"Jex",
+"Sac Poubelle-",
+"Paquet Gant- Latex",
+"Rouleau Papier",
+"Distributeur Mouchoir",
+"Serviette",
+"Eau De Javel (3Lmin)",
+"Lingette (paquet)",
+"Air Fresh",
+"Pates Raticides",
+"Poudre Anti -Fourmis",
+"Raticide (kg)",
+"Gel lavant Main",
+"Lave Vaisselle Liquide",
+"Nettoyant Anti-calcaire",
+"Nettoyant -cuir",
+"Nettoyant-Bois",
+"Nettoyant Multi -Usage",
+"Raclette",
+"Manche à balai En Plastique",
+"Ensemble Pelle et balayette",
+"Seau",
+"Pelle à poussière (petit modèle)",
+"Détartrant WC",
+"Lessive En Poudre Main",
+"Décapant",
+"Dégraissant",
+"Désodorisant Sol",
+"Bloc Désodorisant -type 1",
+"Bloc Désodorisant - Type2"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384102/S20261202250",
+"prio": false,
+"reporte": true
+}
+]
+}
