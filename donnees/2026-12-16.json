@@ -1,0 +1,433 @@
+{
+"ao": [
+{
+"no": "20261200854",
+"famille": "Hémodialyse",
+"objet": "acquisition produits d'hémodialyse pour 2027",
+"objet_ar": "التزود بالمصاف الشعرية و المستلزمات لتصفية الدم بالكلى الاصطناعية لسنة 2027",
+"acheteur": "Hôpital régional de Tabarka",
+"publie": "2026-12-15 11:20:58.224157",
+"limite": "2027-01-11 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141522/20261200854",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261200853",
+"famille": "Hygiène / Désinfection",
+"objet": "(مشروع اقتناء معدّات نظافة حاويات بلاستيكيّة سعة 120 لتر) \n(للمرّة الثّالثة)",
+"objet_ar": "(مشروع اقتناء معدّات نظافة حاويات بلاستيكيّة سعة 120 لتر) \n(للمرّة الثّالثة)",
+"acheteur": "Commune Dhehiba",
+"publie": "2026-12-15 11:12:19.814552",
+"limite": "2026-12-29 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141521/20261200853",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261200487",
+"famille": "Chaussures / Tenues médicales",
+"objet": "Approvisionnement du centre en linges et habillements médicaux et paramédicaux",
+"objet_ar": "التزود بأقمشة و ملابس مهنية",
+"acheteur": "Centre de Traumatologie et des Grands Brûles",
+"publie": "2026-12-15 12:47:45.476438",
+"limite": "2027-01-18 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141528/20261200487",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261203424",
+"famille": "Ophtalmologie",
+"objet": "Fourniture , livraison , installation  et mise en service des équipements d'ophtalmologie",
+"objet_ar": "Fourniture , livraison , installation  et mise en service des équipements d'ophtalmologie",
+"acheteur": "Groupement de santé de base Sidi Bouzid",
+"publie": "2026-12-15 09:50:02.769246",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 30000.0,
+"lots": [
+"Fourniture , livraison , installation et mise en service des équipements d'ophtalmologie — quantite 01"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385423/S20261203424",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203475",
+"famille": "Anesthésie / Réanimation",
+"objet": "FOURNITURE GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL",
+"objet_ar": "FOURNITURE GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-15 11:12:32.676313",
+"limite": "2026-12-21 08:10:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 7500.0,
+"lots": [
+"FOURNITURE GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385478/S20261203475",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203649",
+"famille": "Imagerie",
+"objet": "CONTRAT DE MAINTENANCE PREVENTIVE CORRECTIVE ET CONTROLE QUALITE DE 02 TABLES DE RADIOLOGIE",
+"objet_ar": "CONTRAT DE MAINTENANCE PREVENTIVE CORRECTIVE ET CONTROLE QUALITE DE 02 TABLES DE RADIOLOGIE",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-15 15:51:07.955124",
+"limite": "2026-12-29 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 50000.0,
+"lots": [
+"CONTRAT DE MAINTENANCE PREVENTIVE CORRECTIVE ET CONTROLE QUALITE DE 02 TABLES DE RADIOLOGIE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385660/S20261203649",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203513",
+"famille": "Mobilier hospitalier",
+"objet": "Lit médicalisé mécanique à 2 articulations + Table de lit médicalisée Simplex, réglable en hauteur.",
+"objet_ar": "Lit médicalisé mécanique à 2 articulations + Table de lit médicalisée Simplex, réglable en hauteur.",
+"acheteur": "Hôpital Habib Bourguiba Sfax",
+"publie": "2026-12-15 12:31:05.351297",
+"limite": "2026-12-24 18:28:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 59000.0,
+"lots": [
+"Lit médicalisé mécanique à 2 articulations",
+"Table de lit médicalisée Simplex, réglable en hauteur"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385520/S20261203513",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203654",
+"famille": "Bloc opératoire / Instruments",
+"objet": "إقتناء مواد التنظيف و معدات التعقيم لفائدة مجمع الصحة الأساسية بتطاوين خلال سنة 2027",
+"objet_ar": "إقتناء مواد التنظيف و معدات التعقيم لفائدة مجمع الصحة الأساسية بتطاوين خلال سنة 2027",
+"acheteur": "Groupement de Santé de Base Tataouine",
+"publie": "2026-12-15 16:22:40.345907",
+"limite": "2027-01-02 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"إقتناء مواد التنظيف و معدات التعقيم لفائدة مجمع الصحة الأساسية بتطاوين خلال سنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385665/S20261203654",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203418",
+"famille": "Bloc opératoire / Instruments",
+"objet": "produits désinfectants",
+"objet_ar": "اقتناء مواد التعقيم",
+"acheteur": "المستشفى الجهوي بجبنيانة",
+"publie": "2026-12-15 09:02:34.161806",
+"limite": "2027-01-07 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 30000.0,
+"lots": [
+"produits désinfectants"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385415/S20261203418",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203482",
+"famille": "Consommables médicaux",
+"objet": "Fourniture Sonde vésicale et Dilatateur urétérale",
+"objet_ar": "Fourniture Sonde vésicale et Dilatateur urétérale",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-15 11:29:05.789952",
+"limite": "2026-12-22 08:26:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 2500.0,
+"lots": [
+"Fourniture Sonde vésicale et Dilatateur urétérale"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385485/S20261203482",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203472",
+"famille": "Consommables médicaux",
+"objet": "ACQUISITION ACCESSOIRES PHARMACEUTIQUES",
+"objet_ar": "ACQUISITION ACCESSOIRES PHARMACEUTIQUES",
+"acheteur": "المستشفى الجامعي الحببب بورقيبة بمدنين",
+"publie": "2026-12-15 11:08:03.671761",
+"limite": "2026-12-22 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 66550.0,
+"lots": [
+"ACQUISITION ACCESSOIRES PHARMACEUTIQUES"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385475/S20261203472",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203490",
+"famille": "Consommables médicaux",
+"objet": "ااقتناء معدات ومواد طبية قسط طب الاسنان",
+"objet_ar": "ااقتناء معدات ومواد طبية قسط طب الاسنان",
+"acheteur": "HOPITAL CIRCONSCRIPTION GOUBELLAT",
+"publie": "2026-12-15 11:52:26.786683",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 5000000.0,
+"lots": [
+"اقتناء معدات ومواد طبية قسط طب الااسنان"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385495/S20261203490",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203673",
+"famille": "Consommables médicaux",
+"objet": "إقتناء لوازم طبية لفائدة مجمع الصحة الأساسية  بتطاوين خلال سنة 2027",
+"objet_ar": "إقتناء لوازم طبية لفائدة مجمع الصحة الأساسية  بتطاوين خلال سنة 2027",
+"acheteur": "Groupement de Santé de Base Tataouine",
+"publie": "2026-12-15 16:48:46.062365",
+"limite": "2027-01-02 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"إقتناء لوازم طبية لفائدة مجمع الصحة الأساسية بتطاوين خلال سنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385684/S20261203673",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203663",
+"famille": "Consommables médicaux",
+"objet": "إقتناء لوازم طبية لفائدة وحدات طب الأسنان بمجمع الصحة الأساسية خلال سنة 2027",
+"objet_ar": "إقتناء لوازم طبية لفائدة وحدات طب الأسنان بمجمع الصحة الأساسية خلال سنة 2027",
+"acheteur": "Groupement de Santé de Base Tataouine",
+"publie": "2026-12-15 16:32:32.991168",
+"limite": "2027-01-02 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"إقتناء لوازم طبية لفائدة وحدات طب الأسنان بمجمع الصحة الأساسية خلال سنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385674/S20261203663",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203443",
+"famille": "Hémodialyse",
+"objet": "Acquisition de linge et fourniture d'hébergement pour service hémodialyse pour la policlinique cnss de bizerte( 2ème fois).",
+"objet_ar": "Acquisition de linge et fourniture d'hébergement pour service hémodialyse pour la policlinique cnss de bizerte( 2ème fois).",
+"acheteur": "Caisse Nationale de la Sécurité Sociale",
+"publie": "2026-12-15 10:29:37.485643",
+"limite": "2026-12-24 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 15000.0,
+"lots": [
+"Linge et fourniture d'hébergement pour service d'hémodialyse ."
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385443/S20261203443",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203674",
+"famille": "Laboratoire",
+"objet": "اقتناء الكواشف المخبرية لفائدة وحدات التحاليل الطبية   بمجمع الصحة الأساسية بتطاوين لسنة 2027",
+"objet_ar": "اقتناء الكواشف المخبرية لفائدة وحدات التحاليل الطبية   بمجمع الصحة الأساسية بتطاوين لسنة 2027",
+"acheteur": "Groupement de Santé de Base Tataouine",
+"publie": "2026-12-15 16:54:41.27498",
+"limite": "2027-01-02 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"اقتناء الكواشف المخبرية لفائدة وحدات التحاليل الطبية بمجمع الصحة الأساسية بتطاوين لسنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385686/S20261203674",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203504",
+"famille": "Hygiène / Désinfection",
+"objet": "ACHAT SAVON PATE MECANICIEN ET PAIRE DE GANTS",
+"objet_ar": "ACHAT SAVON PATE MECANICIEN ET PAIRE DE GANTS",
+"acheteur": "Société de Transport du Sahel",
+"publie": "2026-12-15 12:13:21.695154",
+"limite": "2026-12-21 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"ACHAT SAVON PATE MECANICIEN ET PAIRE DE GANTS MECANICIEN 262"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385509/S20261203504",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203488",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition roues pour poubelle public",
+"objet_ar": "Acquisition roues pour poubelle public",
+"acheteur": "Commune de Sousse",
+"publie": "2026-12-15 11:39:25.759028",
+"limite": "2026-12-22 09:15:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 8000.0,
+"lots": [
+"Acquisition roues pour poubelle public"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385492/S20261203488",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203581",
+"famille": "Hygiène / Désinfection",
+"objet": "Consultation relative à l'acquisition de produits de nettoyage Année 2027",
+"objet_ar": "اقتناء مواد تنظيف بالحي الجامعي زاما سليانة بعنوان  سنة  2027",
+"acheteur": "Cité Universitaire ZAMA",
+"publie": "2026-12-15 13:32:02.035837",
+"limite": "2026-12-29 23:59:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 12000.0,
+"lots": [
+"Consultation relative à l'Acquisition de produits de nettoyage Année 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385588/S20261203581",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203440",
+"famille": "Hygiène / Désinfection",
+"objet": "produits de nettoyage",
+"objet_ar": "اقتناء مواد التنظيف",
+"acheteur": "المستشفى الجهوي بجبنيانة",
+"publie": "2026-12-15 10:21:20.462085",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 25000.0,
+"lots": [
+"produits de nettoyage"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385440/S20261203440",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203656",
+"famille": "Hygiène / Désinfection",
+"objet": "اقتـــناء حاجيات المستشفى الجهوي بنفطة من مواد التطهير و اكياس القمامة  لسنة 2027",
+"objet_ar": "اقتـــناء حاجيات المستشفى الجهوي بنفطة من مواد التطهير و اكياس القمامة  لسنة 2027",
+"acheteur": "Hôpital Régional de Nefta",
+"publie": "2026-12-15 16:07:33.236844",
+"limite": "2027-01-13 08:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 10000.0,
+"lots": [
+"اقتـــناء حاجيات المستشفى الجهوي بنفطة من مواد التطهير و اكياس القمامة لسنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385667/S20261203656",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203615",
+"famille": "Autres avis médicaux",
+"objet": "تغذية المرضى وأعوان الاستمرار بالمستشفى المحلي بالكريب",
+"objet_ar": "تغذية المرضى وأعوان الاستمرار بالمستشفى المحلي بالكريب",
+"acheteur": "Hôpital de circonscription du Krib",
+"publie": "2026-12-15 14:58:11.476603",
+"limite": "2026-12-22 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"تغذية المرضى وأعوان الاستمرار بالمستشفى المحلي بالكريب"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385623/S20261203615",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203666",
+"famille": "Autres avis médicaux",
+"objet": "إقتناء مواد كيميائية للإستعمال الطبي لفائدة صيدلية مجمع الصحة الأساسية خلال سنة 2027",
+"objet_ar": "إقتناء مواد كيميائية للإستعمال الطبي لفائدة صيدلية مجمع الصحة الأساسية خلال سنة 2027",
+"acheteur": "Groupement de Santé de Base Tataouine",
+"publie": "2026-12-15 16:38:20.597823",
+"limite": "2027-01-02 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"إقتناء مواد كيميائية للإستعمال الطبي لفائدة صيدلية مجمع الصحة الأساسية خلال سنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385677/S20261203666",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203228",
+"famille": "Délais reportés",
+"objet": "« Acquisition des dispositifs médicaux»",
+"objet_ar": "« Acquisition des dispositifs médicaux»",
+"acheteur": "Hôpital d’Enfants",
+"publie": "2026-12-12 21:29:55.205038",
+"limite": "2026-12-21 11:00:00.0",
+"ancienne_limite": "2026-12-21 10:30:00.0",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"« Acquisition des dispositifs médicaux»"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385212/S20261203228",
+"prio": false,
+"reporte": true
+}
+]
+}
