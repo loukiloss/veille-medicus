@@ -1,0 +1,330 @@
+{
+"ao": [
+{
+"no": "20261200821",
+"famille": "Consommables médicaux",
+"objet": "L’acquisition des réactifs du laboratoire et fourniture médical au profil de l’hôpital militaire universitaire de Sfax (HMUS)",
+"objet_ar": "إقتناء كواشف مخبريةومستلزمات طبية لفائدة قسم المخابر بالمستشفى العسكري الجامعي بصفاقس",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-16 16:08:49.259546",
+"limite": "2027-01-21 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141767/20261200821",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261203730",
+"famille": "Ophtalmologie",
+"objet": "Achat des accessoires et des instruments pour le service Ophtalmologie",
+"objet_ar": "Achat des accessoires et des instruments pour le service Ophtalmologie",
+"acheteur": "Hôpital La Rabta de Tunis",
+"publie": "2026-12-16 10:18:45.614043",
+"limite": "2026-12-19 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 10000.0,
+"lots": [
+"Accessoires et instruments pour le service Ophtalmologie"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385747/S20261203730",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203788",
+"famille": "Anesthésie / Réanimation",
+"objet": "CONSULTATION POUR LES ATTACHES DE SONDE D'INTUBATION",
+"objet_ar": "CONSULTATION POUR LES ATTACHES DE SONDE D'INTUBATION",
+"acheteur": "Hôpital Habib Thameur de Tunis",
+"publie": "2026-12-16 12:28:18.745863",
+"limite": "2026-12-19 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 5000.0,
+"lots": [
+"Systéme d'attache de sonde d'intubation — qté= 2000"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385816/S20261203788",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203878",
+"famille": "Mobilier hospitalier",
+"objet": "ACQUISITION DE DEUX FAUTEUIL DE CHIMIOTHÉRAPIE",
+"objet_ar": "ACQUISITION DE DEUX FAUTEUIL DE CHIMIOTHÉRAPIE",
+"acheteur": "المستشفى الجامعي الحببب بورقيبة بمدنين",
+"publie": "2026-12-16 16:17:14.614922",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 13000.0,
+"lots": [
+"ACQUISITION DE DEUX FAUTEUIL DE CHIMIOTHÉRAPIE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385909/S20261203878",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203821",
+"famille": "Bloc opératoire / Instruments",
+"objet": "ACQUISITION BLOUSE CHIRURGICALES LAVABLES",
+"objet_ar": "ACQUISITION BLOUSE CHIRURGICALES LAVABLES",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-16 14:19:26.655086",
+"limite": "2026-12-19 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"ACQUISITION BLOUSE CHIRURGICALES LAVABLES"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385850/S20261203821",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203801",
+"famille": "Consommables médicaux",
+"objet": "اقتناء مستلزمات طبية",
+"objet_ar": "اقتناء مستلزمات طبية",
+"acheteur": "Hôpital De Circonscription Bouficha",
+"publie": "2026-12-16 13:14:13.101185",
+"limite": "2026-12-18 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"اقتناء مستلزمات طبية — مستلزمات طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385829/S20261203801",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203860",
+"famille": "Consommables médicaux",
+"objet": "ACQUISITION ACCESSOIRES PHARMACEUTIQUES DE LA SALLE DE KT",
+"objet_ar": "ACQUISITION ACCESSOIRES PHARMACEUTIQUES DE LA SALLE DE KT",
+"acheteur": "المستشفى الجامعي الحببب بورقيبة بمدنين",
+"publie": "2026-12-16 15:39:16.303333",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 87102.5,
+"lots": [
+"ACQUISITION ACCESSOIRES PHARMACEUTIQUES DE LA SALLE DE KT"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385890/S20261203860",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203861",
+"famille": "Hémodialyse",
+"objet": "l’achat des accessoires d’hémodialyse adulte et pédiatrique au profit de la pharmacie interne du CHU Hédi CHAKER",
+"objet_ar": "l’achat des accessoires d’hémodialyse adulte et pédiatrique au profit de la pharmacie interne du CHU Hédi CHAKER",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-16 15:41:46.270959",
+"limite": "2026-12-23 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 98580.0,
+"lots": [
+"Filtre de moyenne perméabilité de 1,3 ou 1,4 m ² à 1,7 ou 1,8 m ² KUF ≥10 ML/h/mm Hg Structure capillaire, membrane synthétique et capsule, (membrane et capsule bisphénol free) — QTITE: 360",
+"Aiguille veineuse pour FAV 16 G — QTITE: 1000",
+"Aiguille artérielle pour FAV 17 G — QTITE: 100",
+"Aiguille veineuse pour FAV 17 G — QTITE: 100",
+"Concentré de bicarbonate liquide en bidon de 10 litres — QTITE: 5000",
+"Acide glucosé pour dialysat bicarbonaté ( Ca 1,5 mmol/l,K2 mmol/l) (quantité demandée en litre) — QTITE: 2000",
+"Acide pour dialysat bicarbonaté ( Ca 1,5 mmol/l,K2 mmol/l) (quantité demandée en litre) — QTITE: 3000",
+"Acide pour dialysat bicarbonaté ( Ca 1,5 mmol/l,K3 mmol/l) (quantité demandée en litre) — QTITE: 50",
+"Acide pour dialysat bicarbonaté ( Ca 1,25 mmol/l,K2 mmol/l) (quantité demandée en litre) — QTITE: 700",
+"Désilet fémoral double lumière en téflon, silicone ou en polyuréthane pour hémodialyse ≥ 12 french long≥ 15 cm avec seringue et champ fenestré (largeur ≥ 60 , longueur ≥ 80 cm) — QTITE: 50",
+"Solution désinfectante à froid et à chaud et détartrante du circuit de dialysat des générateurs d'hémodialyse pour générateurs FRESINUS,soumise au contrôle du MSP conditionné ds des bidons de 5 litres — QTITE: 100",
+"Filtre de moyenne perméabilité > 1,8 m ² KUF ≥10 ML /h/mm Hg Structure capillaire, membrane synthétique et capsule, (membrane et capsule bisphénol free) — QTITE: 160",
+"Solution verrou antimicrobien pour cathéter d'hémodialyse anti -coagulante à base de Taurolidine avec héparine OU à base de citrates à 30% (ampoule ) — QTITE: 100",
+"Filtre de haute perméabilité de 1,3 ou 1,4 m ² à 1,7 ou 1,8 m ² KUF ≥ 50 ML/h/mm Hg Clairance , Structure capillaire, membrane synthétique et capsule, (membrane et capsule bisphénol free) — QTITE: 720",
+"Filtre de haute perméabilité de >1,8 m ² KUF ≥ 50 ML/h/mm Hg Clairance , Structure capillaire, membrane synthétique et capsule, (membrane et capsule bisphénol free) — QTITE: 200",
+"Filtre de haute perméabilité 1 m ² à 1,4 m ² KUF ≥ 20ML/h/mm Hg clairance Structure capillaire, membrane synthétique et capsule, (membrane et capsule bisphénol free) — QTITE: 120",
+"Ligne artérioveineuse avec perfuseur et poche de recueilet piège artériel/piège veineux pour générateur FRESINUS OU KIT pour hémodialyse adaptable générateur FRESINUS 4008 B (30ml) — QTITE: 360",
+"Ligne artérioveineuse avec perfuseur et poche de recueil et piège artériel/piège veineux pour générateur GAMBRO OU KIT pour hémodialyse adaptable générateur GAMBRO (22ml) — QTITE: 600",
+"Ligne artérioveineuse avec perfuseur , poche de recueil et piège artériel/piège veineux pour générateur FRESINUS OU KIT pour hémodialyse adaptable générateur FRESINUS 4008 S.V. 10 (22ml) — QTITE: 500",
+"Aiguille artérielle pour FAV 16 G — QTITE: 1000"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385891/S20261203861",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203866",
+"famille": "Laboratoire",
+"objet": "achat d'accessoires et de réactifs de laboratoire",
+"objet_ar": "achat d'accessoires et de réactifs de laboratoire",
+"acheteur": "Institut Hédi Raies d’Ophtalmologie",
+"publie": "2026-12-16 16:07:13.494168",
+"limite": "2026-12-24 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"LOT 1 : ACCESOIRES DU LABORATOIRE",
+"LOT 2 : REACTIFS"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385899/S20261203866",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203809",
+"famille": "Laboratoire",
+"objet": "Fourniture , livraison , installation  et mise en service d’une AUTOMATE D'HEMATOLOGIE",
+"objet_ar": "Fourniture , livraison , installation  et mise en service d’une AUTOMATE D'HEMATOLOGIE",
+"acheteur": "Groupement de santé de base Sidi Bouzid",
+"publie": "2026-12-16 13:30:07.810794",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 10000.0,
+"lots": [
+"Fourniture , livraison , installation et mise en service d’une AUTOMATE D'HEMATOLOGIE — quantite 01"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385837/S20261203809",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203859",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition de produits de nettoyage pour les locaux administratifs",
+"objet_ar": "إقتناء مواد تنظيف لفائدة المقرات الإدارية",
+"acheteur": "Commune de Gabes",
+"publie": "2026-12-16 15:35:02.974278",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 1500.0,
+"lots": [
+"Acquisition de produits de nettoyage pour les locaux administratifs"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385889/S20261203859",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203714",
+"famille": "Hygiène / Désinfection",
+"objet": "ARRU C38/2026 اقتناء مواد تنظيف لفائدة المقر الرئيسي لوكالة التهذيب و التجديد العمراني",
+"objet_ar": "ARRU C38/2026  اقتناء مواد تنظيف لفائدة المقر الرئيسي لوكالة التهذيب و التجديد العمراني",
+"acheteur": "Agence de Réhabilitation et de Rénovation Urbaine",
+"publie": "2026-12-16 09:55:59.974979",
+"limite": "2026-12-28 17:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 10572.0,
+"lots": [
+"اقتناء مواد تنظيف لفائدة المقر الرئيسي لوكالة التهذيب و التجديد العمراني"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385729/S20261203714",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203765",
+"famille": "Hygiène / Désinfection",
+"objet": "حول إقتناء مواد تنظيف بعنوان سنة 2027",
+"objet_ar": "حول إقتناء مواد تنظيف بعنوان سنة 2027",
+"acheteur": "Office des Logements Militaires",
+"publie": "2026-12-16 11:46:54.340158",
+"limite": "2027-01-05 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 12000.0,
+"lots": [
+"حول إقتناء مواد تنظيف بعنوان سنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385791/S20261203765",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203832",
+"famille": "Orthopédie / Rééducation",
+"objet": "acquisition bas de contention élastique",
+"objet_ar": "acquisition bas de contention élastique",
+"acheteur": "السجن المدني ببرج العامري",
+"publie": "2026-12-16 14:36:24.047581",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 150.0,
+"lots": [
+"acquisition bas de contention élastique"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385861/S20261203832",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203834",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "ACQUISITION ACCESSOIRES MEDICAUX",
+"objet_ar": "ACQUISITION ACCESSOIRES MEDICAUX",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-16 14:39:14.591304",
+"limite": "2026-12-21 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"ACQUISITION ACCESSOIRES MEDICAUX"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385863/S20261203834",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261203728",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "التّزوّد بالتجهيزات الطبية لمخزن الدّم (Rhésus cope)",
+"objet_ar": "التّزوّد بالتجهيزات الطبية لمخزن الدّم (Rhésus cope)",
+"acheteur": "Hopital de circonscription de REGUEB",
+"publie": "2026-12-16 10:15:02.81724",
+"limite": "2026-12-22 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 2000.0,
+"lots": [
+"التّزوّد بالتجهيزات الطبية لمخزن الدّم (Rhésus cope)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385745/S20261203728",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261203836",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "FOURNITURE ET INSTALLATION DES ACCESSOIRES POUR EQUIPEMENTS MEDICAUX (193-2026)",
+"objet_ar": "FOURNITURE ET INSTALLATION DES ACCESSOIRES POUR EQUIPEMENTS MEDICAUX (193-2026)",
+"acheteur": "Office de l’Aviation Civile et des  Aéroports",
+"publie": "2026-12-16 14:41:28.276996",
+"limite": "2026-12-24 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 6000.0,
+"lots": [
+"FOURNITURE ET INSTALLATION DES ACCESSOIRES POUR EQUIPEMENTS MEDICAUX (193-2026)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/385865/S20261203836",
+"prio": false,
+"reporte": false
+}
+]
+}
