@@ -1,0 +1,115 @@
+{
+"ao": [
+{
+"no": "20261201159",
+"famille": "Anesthésie / Réanimation",
+"objet": "إقتناء مستلزمات طبية لفائدة أقسام التخذير والإنعاش",
+"objet_ar": "إقتناء مستلزمات طبية لفائدة أقسام التخذير والإنعاش",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-21 08:16:01.967011",
+"limite": "2027-01-21 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141858/20261201159",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261204113",
+"famille": "Cardiologie",
+"objet": "Acquisition consommable et matériels de cathétérisme",
+"objet_ar": "إقتناء موادو أدوات قسطرة",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-19 13:01:06.718938",
+"limite": "2026-12-22 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 90000.0,
+"lots": [
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS pour les lésions longues Diamètre de 2.5 à à 3.5 ou 4 mm et longueur > 40 mm — QTE 20",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 2.75 à 3.5 mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38 ou 40 mm) — QTE 55",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 4mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38mm ou 40 mm) — QTE 05",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 2.5 mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38mm ou 40 mm) — QTE 05"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386183/S20261204113",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204118",
+"famille": "Consommables médicaux",
+"objet": "Achat accessoires médicaux",
+"objet_ar": "اقتناء مستلزمات طبية",
+"acheteur": "المستشفى المحلي بالسبيخة",
+"publie": "2026-12-20 07:22:23.608855",
+"limite": "2027-01-04 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 90000.0,
+"lots": [
+"Achat accessoires médicaux"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386188/S20261204118",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261204111",
+"famille": "Laboratoire",
+"objet": "Acquisition des réactifs pour ionogramme sur appareil de la marque Erbalyte",
+"objet_ar": "Acquisition des réactifs pour ionogramme sur appareil de la marque Erbalyte",
+"acheteur": "Hôpital Régional Hajj Ali Soua de Ksar Hellal",
+"publie": "2026-12-19 12:42:54.088942",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 5000.0,
+"lots": [
+"Acquisition des réactifs pour ionogramme sur appareil de la marque Erbalyte"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386181/S20261204111",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204112",
+"famille": "Hygiène / Désinfection",
+"objet": "ACQUISITION DE DIVERS POUBELLES",
+"objet_ar": "ACQUISITION DE DIVERS POUBELLES",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-19 12:49:50.013808",
+"limite": "2026-12-24 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"ACQUISITION DE DIVERS POUBELLES"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386182/S20261204112",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204106",
+"famille": "Dentaire",
+"objet": "Acquisition des peéces de rechanges dentaire",
+"objet_ar": "Acquisition des peéces de rechanges dentaire",
+"acheteur": "Hôpital Militaire de Bizerte",
+"publie": "2026-12-19 11:34:51.699752",
+"limite": "2026-12-24 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres matériels",
+"budget": 0,
+"lots": [
+"Acquisition des peéces de rechanges dentaire"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386174/S20261204106",
+"prio": false,
+"reporte": false
+}
+]
+}
