@@ -1,0 +1,289 @@
+{
+"ao": [
+{
+"no": "20261201161",
+"famille": "Laboratoire",
+"objet": "Appel d’Offres pour l’approvisionnement \nen milieux de cultures pour le  laboratoire de biochimie",
+"objet_ar": "Appel d’Offres pour l’approvisionnement \nen milieux de cultures pour le  laboratoire de biochimie",
+"acheteur": "Hôpital Aziza Othmana de Tunis",
+"publie": "2026-12-21 09:46:07.376322",
+"limite": "2027-01-20 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141860/20261201161",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261204299",
+"famille": "Anesthésie / Réanimation",
+"objet": "Acquisition Masque laryngés  néonatal",
+"objet_ar": "Acquisition Masque laryngés  néonatal",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-22 08:53:28.297792",
+"limite": "2026-12-24 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 3595.2,
+"lots": [
+"Masque laryngés néonatal (i - gel ) taille : 0",
+"Masque laryngés néonatal taille : 0.5",
+"Masque laryngés néonatal taille : 1"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386384/S20261204299",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204127",
+"famille": "Anesthésie / Réanimation",
+"objet": "GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL",
+"objet_ar": "GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-21 09:34:19.740363",
+"limite": "2026-12-25 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 7500.0,
+"lots": [
+"GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386200/S20261204127",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204146",
+"famille": "Bloc opératoire / Instruments",
+"objet": "ACQUISITION SABOT AUTOCLAVABLE",
+"objet_ar": "ACQUISITION SABOT AUTOCLAVABLE",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-21 10:43:13.335406",
+"limite": "2026-12-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Habillement",
+"budget": 0,
+"lots": [
+"ACQUISITION SABOT AUTOCLAVABLE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386222/S20261204146",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204126",
+"famille": "Consommables médicaux",
+"objet": "CONSOMMABLES FILTRES POUR LE TRAITEMENT D’AIR UNITE ET BLOC OPERATOIRE",
+"objet_ar": "CONSOMMABLES FILTRES POUR LE TRAITEMENT D’AIR UNITE ET BLOC OPERATOIRE",
+"acheteur": "Hôpital Aziza Othmana de Tunis",
+"publie": "2026-12-21 09:29:38.087432",
+"limite": "2027-01-05 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 111.0,
+"lots": [
+"CONSOMMABLES FILTRES POUR LE TRAITEMENT D’AIR UNITE ET BLOC OPERATOIRE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386199/S20261204126",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204240",
+"famille": "Laboratoire",
+"objet": "ACQUISITION REACTIFS POUR SPECTROPHOTOMETRE",
+"objet_ar": "اقتناء كواشف لجهاز SPECTROPHOTOMETRE",
+"acheteur": "Hôpital Régional de Menzel Bourguiba",
+"publie": "2026-12-21 14:39:17.199609",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 2000.0,
+"lots": [
+"ACQUISITION REACTIFS POUR SPECTROPHOTOMETRE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386319/S20261204240",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204158",
+"famille": "Laboratoire",
+"objet": "Acquisition des sachets de prélèvement pour service laboratoire",
+"objet_ar": "Acquisition des sachets de prélèvement pour service laboratoire",
+"acheteur": "Institut Mohamed Kassab d’Orthopédie à Ksar Saïd",
+"publie": "2026-12-21 11:09:28.549276",
+"limite": "2026-12-26 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 5000.0,
+"lots": [
+"Acquisition des sachets de prélèvement pour service laboratoire"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386236/S20261204158",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204254",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition de produits de nettoyage",
+"objet_ar": "اقتناء مواد تنظيف",
+"acheteur": "Commissariat Régional au Développement Agricole de  Sidi Bouzid",
+"publie": "2026-12-21 15:24:40.805486",
+"limite": "2026-12-30 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 5000.0,
+"lots": [
+"Acquisition de produits de nettoyage"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386335/S20261204254",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204130",
+"famille": "Hygiène / Désinfection",
+"objet": "اقتناء مواد التنظيف و معدات التنظيف لسنة 2027",
+"objet_ar": "اقتناء مواد التنظيف و معدات التنظيف لسنة 2027",
+"acheteur": "Centre de protection sociale El Amen",
+"publie": "2026-12-21 10:00:29.083486",
+"limite": "2026-12-30 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"مواد التنظيف",
+"معدات التنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386204/S20261204130",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204142",
+"famille": "Orthopédie / Rééducation",
+"objet": "Prothèse tube 24-30",
+"objet_ar": "Prothèse tube 24-30",
+"acheteur": "Hôpital Habib Bourguiba Sfax",
+"publie": "2026-12-21 10:35:23.170421",
+"limite": "2026-12-25 18:32:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 1500.0,
+"lots": [
+"Prothèse tube 24-30"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386217/S20261204142",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204248",
+"famille": "Orthopédie / Rééducation",
+"objet": "استشارة لاقتناء معدات لوحدة العلاج الطبيعي",
+"objet_ar": "استشارة لاقتناء معدات لوحدة العلاج الطبيعي",
+"acheteur": "Groupement de santé de base Sidi Bouzid",
+"publie": "2026-12-21 15:04:25.991592",
+"limite": "2026-12-28 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 5000.0,
+"lots": [
+"استشارة لاقتناء معدات لوحدة العلاج الطبيعي — quantite 01"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386329/S20261204248",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204164",
+"famille": "Orthopédie / Rééducation",
+"objet": "Acquisition des Articles pour l’Unité de Kinésithérapie",
+"objet_ar": "Acquisition des Articles pour l’Unité de Kinésithérapie",
+"acheteur": "Hôpital Charles Nicolle de Tunis",
+"publie": "2026-12-21 11:36:11.682951",
+"limite": "2026-12-30 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 3705.0,
+"lots": [
+"Coussin visage — En format U",
+"Corsets dorsaux — Tailles : M,L et XL",
+"Colliers cervicaux — C3 (tailles: M,L et XL)",
+"Colliers cervicaux — C4 (Tailles: M,L et XL)",
+"Ballons de Klein",
+"Coussins triangulaires — grands",
+"Coussins triangulaires — petits",
+"Coussins cals — petits pour l'épaule",
+"Coussins cals — grands pour les genoux",
+"Elastiques — à 3 niveaux de force",
+"Poids bracelets — de 500g à 4kg",
+"Cold pack",
+"Thermo-pack — Compresse de boue thermale"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386242/S20261204164",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204175",
+"famille": "Dentaire",
+"objet": "صيانة معدات طب الأسنان",
+"objet_ar": "صيانة معدات طب الأسنان",
+"acheteur": "Prison de kasserine",
+"publie": "2026-12-21 11:50:34.13654",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"صيانة معدات طب الأسنان"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386253/S20261204175",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204178",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "ACQUISION EQUIPEMENTS MEDICAUX",
+"objet_ar": "ACQUISION EQUIPEMENTS MEDICAUX",
+"acheteur": "Hôpital Habib Thameur de Tunis",
+"publie": "2026-12-21 11:59:21.804617",
+"limite": "2026-12-24 10:15:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"ACQUISION EQUIPEMENTS MEDICAUX — q 1"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386256/S20261204178",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204153",
+"famille": "Autres avis médicaux",
+"objet": "Acquisition des cadres et verres pour lunettes optiques",
+"objet_ar": "اقتناء نظارات طبية و تركيب بلور طبي لفائدة مصلحة الطب المدرسي و الجامعي بسوسة",
+"acheteur": "Direction  régionale de santé sousse",
+"publie": "2026-12-21 10:56:25.062585",
+"limite": "2027-01-05 10:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres matériels",
+"budget": 40000.0,
+"lots": [
+"acquisition des cadres et verres pour lunettes optiques — 01"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386231/S20261204153",
+"prio": false,
+"reporte": false
+}
+]
+}
