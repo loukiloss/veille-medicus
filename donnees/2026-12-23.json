@@ -1,0 +1,356 @@
+{
+"ao": [
+{
+"no": "20261201212",
+"famille": "Consommables médicaux",
+"objet": "ACQUISITION ACCESSOIRES MEDICAUX POUR SERVICES PHARMACIE DEPOT A L HOPITAL REGIONAL DE BENGARDE 2027",
+"objet_ar": "اقتناء مستلزمات طبية لقسم الصيدلية لسنة 2027 مع حالة التأكد",
+"acheteur": "Hôpital Régionale de Bengardane",
+"publie": "2026-12-22 11:41:19.577639",
+"limite": "2027-01-05 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141919/20261201212",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201203",
+"famille": "Consommables médicaux",
+"objet": "acquisition accessoires médicaux pour service dialyse a l'hôpital régional de bengardene 2027",
+"objet_ar": "اقتناء مستلزمات طبية لقسم تصفية الدم بالمستشفى الجهوي ببنقردان لسنة 2027",
+"acheteur": "Hôpital Régionale de Bengardane",
+"publie": "2026-12-22 10:01:30.485783",
+"limite": "2027-01-20 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141906/20261201203",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201208",
+"famille": "Laboratoire",
+"objet": "Acquisition d’Accessoires et Réactifs divers de Laboratoire",
+"objet_ar": "Acquisition d’Accessoires et Réactifs divers de Laboratoire",
+"acheteur": "Hopital Régional Mahress",
+"publie": "2026-12-22 10:44:17.772058",
+"limite": "2027-01-20 10:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141914/20261201208",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201219",
+"famille": "Laboratoire",
+"objet": "mise a la disposition d un automate nouvel technologie aves achat de sreactifs / automate compteur globulaire",
+"objet_ar": "وضع جهاز مخبري جديد على الدمة مع شراء الكواشف المخبرية",
+"acheteur": "Hopital Régional de Jammel",
+"publie": "2026-12-22 13:27:25.654665",
+"limite": "2027-01-22 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141926/20261201219",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201232",
+"famille": "Hygiène / Désinfection",
+"objet": "la fourniture, essais, déchargement et transport de produit polymère pour la déshydratation mécanique des boues de plusieurs stations d’épuration",
+"objet_ar": "توفير ونقل وتفريغ والقيام بتجارب لمادة البوليمار للتجفيف الميكانيكي للحمأة لمختلف محطات التطهير.",
+"acheteur": "Office National de l’Assainissement",
+"publie": "2026-12-22 17:04:36.566601",
+"limite": "2027-02-23 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141944/20261201232",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261204353",
+"famille": "Consommables médicaux",
+"objet": "Fourniture Sonde vésicale et Dilatateur urétérale",
+"objet_ar": "Fourniture Sonde vésicale et Dilatateur urétérale",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-22 12:07:50.173629",
+"limite": "2026-12-29 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 3036.0,
+"lots": [
+"Sonde vésicale type foley 100% silicone ch 20",
+"Aiguille d'incision facale 18 G largeur 4.5 mm L5 cm",
+"Dilatateur urétérale CH6",
+"Dilatateur urétérale CH8",
+"Dilatateur urétérale CH10",
+"Dilatateur urétérale CH12",
+"Dilatateur urétérale CH14",
+"Dilatateur urétérale CH16"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386441/S20261204353",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204350",
+"famille": "Consommables médicaux",
+"objet": "اقتناء لوازم طبية لفائدة المخبر الجهوي لحفظ الصحة   بمجمع الصحة الأساسية بتطاوين لسنة 2027",
+"objet_ar": "اقتناء لوازم طبية لفائدة المخبر الجهوي لحفظ الصحة   بمجمع الصحة الأساسية بتطاوين لسنة 2027",
+"acheteur": "Groupement de Santé de Base Tataouine",
+"publie": "2026-12-22 11:56:54.075783",
+"limite": "2027-01-04 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"اقتناء لوازم طبية لفائدة المخبر الجهوي لحفظ الصحة بمجمع الصحة الأساسية بتطاوين لسنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386438/S20261204350",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204322",
+"famille": "Consommables médicaux",
+"objet": "مستلزمات طبية 2027",
+"objet_ar": "مستلزمات طبية 2027",
+"acheteur": "Hôpital de Circonscription de Sened",
+"publie": "2026-12-22 10:13:08.079107",
+"limite": "2027-01-05 08:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 99000.0,
+"lots": [
+"مستلزمات طبية 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386409/S20261204322",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261204372",
+"famille": "Laboratoire",
+"objet": "Approvisionnement en réactifs pour le  Laboratoire d’anatomie et de cytologie pathologiques A Budget de Recherche: LR21SP01",
+"objet_ar": "Approvisionnement en réactifs pour le  Laboratoire d’anatomie et de cytologie pathologiques A Budget de Recherche: LR21SP01",
+"acheteur": "Institut Salah Azaïez",
+"publie": "2026-12-22 13:51:21.833553",
+"limite": "2026-12-26 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 18620.0,
+"lots": [
+"MinION Flow cell(R10.4.1 DNA)",
+"Ligation Sequencing KIT V 14",
+"Flow Cell Wash Kit",
+"Pancancer pro+4aVAR data analysid",
+"Nano Adapter XL (24 échantillons)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386460/S20261204372",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204351",
+"famille": "Laboratoire",
+"objet": "ACQUISITION AUTOMATE DE BIOCHIMIE",
+"objet_ar": "اقتناء الة AUTOMATE DE BIOCHIMIE",
+"acheteur": "GROUPEMENT DE SANTE DE BASE DE L’ARIANA",
+"publie": "2026-12-22 11:59:29.132294",
+"limite": "2026-12-28 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"ACQUISITION AUTOMATE DE BIOCHIMIE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386439/S20261204351",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204345",
+"famille": "Laboratoire",
+"objet": "اقتناء الكواشف المخبرية لفائدة المخبر الجهوي لحفظ الصحة   بمجمع الصحة الأساسية بتطاوين لسنة 2027",
+"objet_ar": "اقتناء الكواشف المخبرية لفائدة المخبر الجهوي لحفظ الصحة   بمجمع الصحة الأساسية بتطاوين لسنة 2027",
+"acheteur": "Groupement de Santé de Base Tataouine",
+"publie": "2026-12-22 11:35:50.606664",
+"limite": "2027-01-04 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"اقتناء الكواشف المخبرية لفائدة المخبر الجهوي لحفظ الصحة بمجمع الصحة الأساسية بتطاوين لسنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386433/S20261204345",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204320",
+"famille": "Laboratoire",
+"objet": "Consultation d'achat des réactifs de laboratoire de l'hôpital de Ras Jebel",
+"objet_ar": "استشارة متعلقة باقتناء كشوفات مخبيرية لفائدة المستشفى المحلي براس الجبل لسنة 2027",
+"acheteur": "Hôpital De Circonscription Hassen Belkhouja Ras Jebel",
+"publie": "2026-12-22 10:03:27.867214",
+"limite": "2027-01-11 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 1200.0,
+"lots": [
+"GLYCÉMIE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386407/S20261204320",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261204415",
+"famille": "Hygiène / Désinfection",
+"objet": "Produit de désinfection pour le marché de gros Poisson zarzouna",
+"objet_ar": "Produit de désinfection pour le marché de gros Poisson zarzouna",
+"acheteur": "Commune de Bizerte",
+"publie": "2026-12-22 16:46:43.537738",
+"limite": "2026-12-25 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 10000.0,
+"lots": [
+"Produit de désinfection pour le marché de gros Poisson zarzouna"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386508/S20261204415",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204388",
+"famille": "Dentaire",
+"objet": "Acquisition des équipements médico-dentaires",
+"objet_ar": "إقتناء تجهيزات طبية",
+"acheteur": "Clinique Hospitalo-universataire de médecine dentaire de monastir",
+"publie": "2026-12-22 14:48:30.01993",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 26700.0,
+"lots": [
+"Capteur d'imagerie intra-orale numérique directe — Qté : 4",
+"Appareil pour thermoformage — Qté : 1",
+"Thermo soudeuse — Qté : 5",
+"Photopolymérisateur pour résine — Qté : 2"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386479/S20261204388",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204347",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "DISPOSITIFS MEDICAUX",
+"objet_ar": "DISPOSITIFS MEDICAUX",
+"acheteur": "Hôpital Mongi Slim à la Marsa",
+"publie": "2026-12-22 11:37:48.788015",
+"limite": "2026-12-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"DISPOSITIFS MEDICAUX"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386435/S20261204347",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204304",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "Acquisition accessoires medicales",
+"objet_ar": "Acquisition accessoires medicales",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-22 09:16:08.408041",
+"limite": "2026-12-28 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 69176.5,
+"lots": [
+"ID-DIACELL I II III (3x10 ml)",
+"ID-DIACELL IP- IIP- IIIP (3x10 ml)",
+"ID-DIAPANEL (11x4 ml)",
+"ID-DIAPANEL P (11x 4 ml)",
+"ID-DIACELL / ABO (A1B) (2 x 10 ml)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386389/S20261204304",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204362",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "Acquisition des accessoires dispositifs médicaux",
+"objet_ar": "Acquisition des accessoires dispositifs médicaux",
+"acheteur": "Hopital de circonscription de Chebika",
+"publie": "2026-12-22 12:44:20.497948",
+"limite": "2027-01-05 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 18000.0,
+"lots": [
+"Acquisition des accessoires dispositifs médicaux"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386450/S20261204362",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261204323",
+"famille": "Chaussures / Tenues médicales",
+"objet": "TENUE DE TRAVAIL POUR L'EQUIPE MEDICAL ET PARA MEDICAL",
+"objet_ar": "اكساء الاعوان الطبيين والشبه الطبيين",
+"acheteur": "Hôpital de circonscription Hajeb layoun",
+"publie": "2026-12-22 10:23:55.417084",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Habillement",
+"budget": 15000.0,
+"lots": [
+"TENUE DE TRAVAIL POUR L'EQUIPE MEDICAL ET PARA MEDICAL"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386410/S20261204323",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261202614",
+"famille": "Délais reportés",
+"objet": "la Fourniture et installation d’un Fibroscope d’intubation 2eme fois",
+"objet_ar": "la Fourniture et installation d’un Fibroscope d’intubation 2eme fois",
+"acheteur": "Centre de Traumatologie et des Grands Brûles",
+"publie": "2026-12-09 14:15:24.861842",
+"limite": "2026-12-29 10:00:00.0",
+"ancienne_limite": "2026-12-24 10:00:00.0",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 75000.0,
+"lots": [
+"la Fourniture et installation d’un Fibroscope d’intubation 2eme fois"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/384510/S20261202614",
+"prio": false,
+"reporte": true
+}
+]
+}
