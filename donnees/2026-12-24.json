@@ -1,0 +1,253 @@
+{
+"ao": [
+{
+"no": "20261201209",
+"famille": "Imagerie",
+"objet": "Equipements de radiologie",
+"objet_ar": "تجهيزات للتصوير الطبي بالأشعة",
+"acheteur": "Ministère de la Santé",
+"publie": "2026-12-23 09:43:12.505259",
+"limite": "2027-02-19 09:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141915/20261201209",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201265",
+"famille": "Consommables médicaux",
+"objet": "Acquisition des dispositifs  médicaux pour divers services à hôpital Universitaire Farhat Hached Sousse suite à des nouveaux articles et des articles infructueux",
+"objet_ar": "اقتناء مستلزمات طبية لفائدة مختلف الأقسام الاستشفائية بالمستشفى الجامعي فرحات حشاد سوسة تبعا لفصول غير مثمرة وفصول جديدة بآجال مختصرة",
+"acheteur": "Hôpital Farhat Hached Sousse",
+"publie": "2026-12-23 14:06:17.120141",
+"limite": "2027-01-09 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141982/20261201265",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201260",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition de produits d’hygiène et de leurs accessoires.",
+"objet_ar": "اقتنـــاء \n مـواد حفظ الصحة ومستلزماتها",
+"acheteur": "Hôpital La Rabta de Tunis",
+"publie": "2026-12-23 12:55:16.979327",
+"limite": "2027-01-22 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141976/20261201260",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201261",
+"famille": "Autres avis médicaux",
+"objet": "Acquisition des équipements de formation à l’installation des réseaux de gaz naturel pour le centre de formation et d’apprentissage professionnel Bizerte pour la sixième fois.",
+"objet_ar": "اقتناء معدات تكوين في تركيب شبكات الغاز الطبيعي لفائدة مركز التكوين والتدريب المهني بنزرت للمرة السادسة.\" برنامج إرادة\"",
+"acheteur": "Agence Tunisienne de la Formation Professionnelle",
+"publie": "2026-12-23 13:14:28.567482",
+"limite": "2027-01-27 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141977/20261201261",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261200623",
+"famille": "Délais reportés",
+"objet": "x  إقتناء وسائل الحماية من خطر الأشعة\nلفائدة المستشفى العسكري الأصلي للتعليم بتونس",
+"objet_ar": "x  إقتناء وسائل الحماية من خطر الأشعة\nلفائدة المستشفى العسكري الأصلي للتعليم بتونس",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-09 09:07:37.732097",
+"limite": "2027-02-01 10:00:00.0",
+"ancienne_limite": "2027-01-11 10:00:00.0",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/141283/20261200623",
+"prio": false,
+"reporte": true
+}
+],
+"consultation": [
+{
+"no": "S20261204503",
+"famille": "Cardiologie",
+"objet": "Acquisition d'unité désilet fémoral pour le service de dialyse",
+"objet_ar": "اقتناء وحدة طقم القسطرة الفخذية لفائدة قسم تصفية الدم",
+"acheteur": "Hôpital Régional du Kef",
+"publie": "2026-12-23 14:08:21.726068",
+"limite": "2026-12-28 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 10000.0,
+"lots": [
+"Acquisition d'unité désilet fémoral pour le service de dialyse"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386609/S20261204503",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204482",
+"famille": "Consommables médicaux",
+"objet": "acquisition des reactifs et consommables des unites de laboratoire",
+"objet_ar": "اقتناء مستلزمات المخابر",
+"acheteur": "المستشفى المحلي بالوسلاتية",
+"publie": "2026-12-23 12:19:02.761101",
+"limite": "2027-01-08 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 50000.0,
+"lots": [
+"divers accessoires — 44 articles",
+"reactif automate — 34 articles",
+"reactifs NFS Mindray — 1 artricles",
+"Réactifs NFS horiba — 4 articles"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386584/S20261204482",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261204440",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition produits désinfectant pour chaise dentaire",
+"objet_ar": "Acquisition produits désinfectant pour chaise dentaire",
+"acheteur": "Hôpital Régional de Ben Arous",
+"publie": "2026-12-23 10:18:07.865592",
+"limite": "2026-12-28 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 2500.0,
+"lots": [
+"produit pour le nettoyage et la décontamination du système d'aspiration de la chaise dentaire — bordereau des prix"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386540/S20261204440",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204490",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition poubelle de tri sélectif",
+"objet_ar": "Acquisition poubelle de tri sélectif",
+"acheteur": "Centre de Traumatologie et des Grands Brûles",
+"publie": "2026-12-23 12:46:43.153017",
+"limite": "2026-12-30 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 6750.0,
+"lots": [
+"Acquisition poubelle de tri sélectif"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386594/S20261204490",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204480",
+"famille": "Hygiène / Désinfection",
+"objet": "مواد تنظيف لسنة 2027",
+"objet_ar": "مواد تنظيف لسنة 2027",
+"acheteur": "Hôpital De Circonscription De Bir El Hfay",
+"publie": "2026-12-23 12:15:23.491538",
+"limite": "2027-01-08 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"مواد تنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386582/S20261204480",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261204451",
+"famille": "Hygiène / Désinfection",
+"objet": "acquisition des produits hygiène l'hôpital régional de bengardene 2027",
+"objet_ar": "اقتناء لوازم التنظيف بالمستشفى الجهوي ببنقردان لسنة 2027",
+"acheteur": "Hôpital Régionale de Bengardane",
+"publie": "2026-12-23 10:53:25.823644",
+"limite": "2027-01-12 08:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 40000.0,
+"lots": [
+"اقتناءلوازم التنظيف 2027 — لوازم التنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386552/S20261204451",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204502",
+"famille": "Hygiène / Désinfection",
+"objet": "Consultation N°01/2027 deuxième relance acquisition de produits de nettoyage et de désinfection au profit de l'INS pour l'année 2027",
+"objet_ar": "استشارة عدد 01/2027 للمرة الثانية متعلقة باقتناء وتوفير مواد التنظيف والتطهير ومستلزماتها لفائدة المعهد الوطني للاحصاء بعنوان سنة 2027",
+"acheteur": "Institut National de la Statistique",
+"publie": "2026-12-23 14:08:25.368617",
+"limite": "2027-01-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 20540.0,
+"lots": [
+"اقتناء مواد تنظيف وتطهير ومستلزماتها",
+"اقتناء مواد تنظيف وتطهير ومستلزماتها",
+"اقتناء مواد تنظيف وتطهير ومستلزماتها"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386608/S20261204502",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204433",
+"famille": "Orthopédie / Rééducation",
+"objet": "Acquisition Prothèse totale du genou",
+"objet_ar": "Acquisition Prothèse totale du genou",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-23 09:38:19.947427",
+"limite": "2026-12-26 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 10500.0,
+"lots": [
+"Prothèse totale du genou de reprise avec hemi-cale tibiale + quille tibiale et cale fémorale distale + quille"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386530/S20261204433",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204495",
+"famille": "Orthopédie / Rééducation",
+"objet": "achat equipements de kinesitherapie",
+"objet_ar": "اقتناء تجهيزات العلاج الطبيعي",
+"acheteur": "المستشفى المحلي بالوسلاتية",
+"publie": "2026-12-23 13:27:53.044878",
+"limite": "2026-12-26 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 10000.0,
+"lots": [
+"تجهيزات العلاج الطبيعي — 05 ضقفهؤمثس"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386600/S20261204495",
+"prio": true,
+"reporte": false
+}
+]
+}
