@@ -1,0 +1,274 @@
+{
+"ao": [
+{
+"no": "20261201517",
+"famille": "Bloc opératoire / Instruments",
+"objet": "acquisition de dispositifs médicaux  pour service de chirurgie cardio-vasculaire",
+"objet_ar": "اقتنــــاء مستلزمــات طبية لفائدة قسم جراحة القلب و الشرايين",
+"acheteur": "Hôpital La Rabta de Tunis",
+"publie": "2026-12-24 13:39:38.842775",
+"limite": "2027-01-25 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142129/20261201517",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201523",
+"famille": "Consommables médicaux",
+"objet": "اقتناء مستلزمات طبية لفائدة قسم القلب  بمستشفى الحبيب بورقيبة بمدنين",
+"objet_ar": "اقتناء مستلزمات طبية لفائدة قسم القلب  بمستشفى الحبيب بورقيبة بمدنين",
+"acheteur": "المستشفى الجامعي الحببب بورقيبة بمدنين",
+"publie": "2026-12-24 11:55:41.890794",
+"limite": "2027-01-25 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142135/20261201523",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201541",
+"famille": "Hygiène / Désinfection",
+"objet": "acquisition de matériels de propreté et de voirie",
+"objet_ar": "إقتناء معدّات نظافة  قسط عدد 01 (إفتناء رافعة صغيرة ) و قسط عدد 2 (إقتناء شاحنة ضاغطة سعة 16م3)",
+"acheteur": "Commune Gerimet Hicher",
+"publie": "2026-12-24 15:07:26.016826",
+"limite": "2027-01-27 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres matériels",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142157/20261201541",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201505",
+"famille": "Chaussures / Tenues médicales",
+"objet": "اقتناء أزياء الشغل لفائدة العملة ومستلزمات الوقاية والسلامة المهنية لفائدة المرشدين التطبيقيين للتربية العاملين بالمؤسسات التربوية الراجعة بالنظر للمندوبية الجهوية للتربية بصفاقس2",
+"objet_ar": "اقتناء أزياء الشغل لفائدة العملة ومستلزمات الوقاية والسلامة المهنية لفائدة المرشدين التطبيقيين للتربية العاملين بالمؤسسات التربوية الراجعة بالنظر للمندوبية الجهوية للتربية بصفاقس2",
+"acheteur": "Commissariat régional de l’éducation de Sfax 2",
+"publie": "2026-12-24 10:29:45.507676",
+"limite": "2027-01-25 09:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Habillement",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142115/20261201505",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261204657",
+"famille": "Oxygénothérapie / Aspiration",
+"objet": "MASQUE A OXYGENE AVEC NEBULISEUR",
+"objet_ar": "MASQUE A OXYGENE AVEC NEBULISEUR",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-24 16:08:33.348678",
+"limite": "2026-12-28 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 1500.0,
+"lots": [
+"MASQUE A OXYGENE AVEC NEBULISEUR"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386780/S20261204657",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204571",
+"famille": "Bloc opératoire / Instruments",
+"objet": "FOURNITURE ET LIVRAISON DES INSTRUMENTATIONS POUR BLOC TRAUMATOLOGIE",
+"objet_ar": "FOURNITURE ET LIVRAISON DES INSTRUMENTATIONS POUR BLOC TRAUMATOLOGIE",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-24 10:25:48.34896",
+"limite": "2027-01-07 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 65000.0,
+"lots": [
+"FOURNITURE ET LIVRAISON DES INSTRUMENTATIONS POUR BLOC TRAUMATOLOGIE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386685/S20261204571",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204575",
+"famille": "Consommables médicaux",
+"objet": "Accessoires médicales à usage unique divers",
+"objet_ar": "Accessoires médicales à usage unique divers",
+"acheteur": "Hôpital Habib Bourguiba Sfax",
+"publie": "2026-12-24 10:43:58.063849",
+"limite": "2026-12-29 18:35:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 35300.0,
+"lots": [
+"Flacon de Redon 400 ml",
+"Coiffe U.U — quantité 7500",
+"Sur blouse de visiteur — quantit 6400 selon fiche ci jointe",
+"Sur chaussure — quantité 6000 selon fiche ci jointe",
+"Masque chirurgical avec élastique",
+"Calot"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386690/S20261204575",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204641",
+"famille": "Consommables médicaux",
+"objet": "TROIS COMPRESSEURS A PISTON.",
+"objet_ar": "TROIS COMPRESSEURS A PISTON.",
+"acheteur": "Société des Transports de Tunis",
+"publie": "2026-12-24 15:16:17.358227",
+"limite": "2027-01-02 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 50000.0,
+"lots": [
+"TROIS COMPRESSEURS A PISTON."
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386763/S20261204641",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204650",
+"famille": "Consommables médicaux",
+"objet": "اقتناء مستلزمات طبية",
+"objet_ar": "اقتناء مستلزمات طبية",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-24 16:00:07.732585",
+"limite": "2027-01-08 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 6000.0,
+"lots": [
+"اقتناء مستلزمات طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386772/S20261204650",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204647",
+"famille": "Consommables médicaux",
+"objet": "اقتناء مستلزمات طبية",
+"objet_ar": "اقتناء مستلزمات طبية",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-24 15:58:15.276386",
+"limite": "2027-01-08 15:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 1000.0,
+"lots": [
+"اقتناء مستلزمات طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386769/S20261204647",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204550",
+"famille": "Hygiène / Désinfection",
+"objet": "Savon antiseptique",
+"objet_ar": "Savon antiseptique",
+"acheteur": "Institut National de Neurologie Tunis",
+"publie": "2026-12-24 09:16:49.294911",
+"limite": "2026-12-26 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Savon antiseptique"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386662/S20261204550",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204588",
+"famille": "Hygiène / Désinfection",
+"objet": "acquisition produits de nettoyage",
+"objet_ar": "إقتناء مواد تنظيف",
+"acheteur": "Conseil Supérieur de l'Education et de l'Enseignement",
+"publie": "2026-12-24 11:18:10.942403",
+"limite": "2026-12-28 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 6000.0,
+"lots": [
+"acquisition produits de nettoyage"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386704/S20261204588",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204684",
+"famille": "Hygiène / Désinfection",
+"objet": "اقتناء مواد مطهرة و معقمة",
+"objet_ar": "اقتناء مواد مطهرة و معقمة",
+"acheteur": "سجن قبلي",
+"publie": "2026-12-25 08:54:13.642306",
+"limite": "2027-01-05 08:40:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"اقتناء مواد مطهرة و معقمة"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386810/S20261204684",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204607",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition des équipements de jardinage et de nettoyage",
+"objet_ar": "Acquisition des équipements de jardinage et de nettoyage",
+"acheteur": "Institut Supérieur des Etudes Technologiques de Jendouba",
+"publie": "2026-12-24 12:27:53.929765",
+"limite": "2027-01-08 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 11380.0,
+"lots": [
+"Acquisition des équipements de jardinage",
+"Acquisition des équipements de nettoyage — Acquisition de nettoyage"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386728/S20261204607",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204651",
+"famille": "Autres avis médicaux",
+"objet": "tendeuse médicales à tete pivotante",
+"objet_ar": "tendeuse médicales à tete pivotante",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-24 16:02:08.040606",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 1500.0,
+"lots": [
+"tendeuse médicales à tete pivotante"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386773/S20261204651",
+"prio": false,
+"reporte": false
+}
+]
+}
