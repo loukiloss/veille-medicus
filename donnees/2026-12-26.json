@@ -1,0 +1,234 @@
+{
+"ao": [
+{
+"no": "20261201526",
+"famille": "Anesthésie / Réanimation",
+"objet": "Respirateurs d'anesthésie et de réanimation",
+"objet_ar": "تجهيزات طبية خاصة بالتخدير والانعاش",
+"acheteur": "Ministère de la Santé",
+"publie": "2026-12-25 10:18:35.081264",
+"limite": "2027-02-12 09:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142140/20261201526",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201576",
+"famille": "Consommables médicaux",
+"objet": "Acquisition dispositifs médicaux",
+"objet_ar": "طلب عروض في اقتناء لوازم طبية",
+"acheteur": "Hôpital De Circonscription Hassen Belkhouja Ras Jebel",
+"publie": "2026-12-25 12:38:19.290019",
+"limite": "2027-01-25 09:20:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142196/20261201576",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201606",
+"famille": "Laboratoire",
+"objet": "تزويد المستشفى الجهوي الحسين بوزيان بقفصة بمستلزمات قسم المخبر خلال سنة 2027 .",
+"objet_ar": "تزويد المستشفى الجهوي الحسين بوزيان بقفصة بمستلزمات قسم المخبر خلال سنة 2027 .",
+"acheteur": "Hôpital régional housine bouzeine Gafsa",
+"publie": "2026-12-25 22:40:10.60053",
+"limite": "2027-01-27 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142228/20261201606",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201551",
+"famille": "Laboratoire",
+"objet": "automate de turbidimétrie des protéines",
+"objet_ar": "automate de turbidimétrie des protéines",
+"acheteur": "Hôpital Charles Nicolle de Tunis",
+"publie": "2026-12-25 09:19:12.697811",
+"limite": "2027-02-02 09:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142168/20261201551",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261102371",
+"famille": "Délais reportés",
+"objet": "ACCESSOIRES DE LABORATOIRE",
+"objet_ar": "التزود بمستلزمات المخابر",
+"acheteur": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+"publie": "2026-11-26 14:38:01.727133",
+"limite": "2027-01-26 09:00:00.0",
+"ancienne_limite": "2026-12-29 09:00:00.0",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/140692/20261102371",
+"prio": false,
+"reporte": true
+}
+],
+"consultation": [
+{
+"no": "S20261204694",
+"famille": "Anesthésie / Réanimation",
+"objet": "GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL",
+"objet_ar": "GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-25 09:53:44.146805",
+"limite": "2026-12-30 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 7500.0,
+"lots": [
+"GEL LUBRIFIANT STERILE LIDOCAINE EN SERINGUE PRE REMPLIE 10 MLCPOUR ANESTHESIE LOCAL"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386820/S20261204694",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204765",
+"famille": "Monitoring / Électromédical",
+"objet": "Achat des instruments de biopsie et des accessoires pour bistouri électriques",
+"objet_ar": "Achat des instruments de biopsie et des accessoires pour bistouri électriques",
+"acheteur": "Hôpital La Rabta de Tunis",
+"publie": "2026-12-25 14:12:16.196782",
+"limite": "2026-12-29 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 30000.0,
+"lots": [
+"Instruments de biopsie et accessoires pour bistouris électriques"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386897/S20261204765",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204724",
+"famille": "Bloc opératoire / Instruments",
+"objet": "acquisition des tombours de lingue autoclavables avec filtre",
+"objet_ar": "acquisition des tombours de lingue autoclavables avec filtre",
+"acheteur": "Hôpital régional de Sidi Bouzid",
+"publie": "2026-12-25 12:03:55.518214",
+"limite": "2027-01-09 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 1250.0,
+"lots": [
+"acquisition des tombours de lingue autoclavables avec filtre — ens"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386852/S20261204724",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204714",
+"famille": "Laboratoire",
+"objet": "achat consommables et reactifs de laboratoire",
+"objet_ar": "اقتناء مستلزمات وكواشف المخبر",
+"acheteur": "المستشفى المحلي بالوسلاتية",
+"publie": "2026-12-25 11:04:31.007421",
+"limite": "2027-01-08 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 70000.0,
+"lots": [
+"divers accessoires — 37 articles",
+"reactifs automate — 34 articles",
+"reactifs NFS mindray — 1 articlers",
+"reactifs NFS horiba — 4 articles",
+"reactifs TP&IONO — 5 ARTICLES"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386842/S20261204714",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261204782",
+"famille": "Laboratoire",
+"objet": "acquisition des projecteurs LED",
+"objet_ar": "إقتناء كواشف كهربائية",
+"acheteur": "Ministère de la Défense Nationale",
+"publie": "2026-12-25 15:35:30.377116",
+"limite": "2027-01-13 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"acquisition des projecteurs LED"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386915/S20261204782",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204772",
+"famille": "Hygiène / Désinfection",
+"objet": "Produit de désinfection pour le marché de gros Poisson zarzouna",
+"objet_ar": "Produit de désinfection pour le marché de gros Poisson zarzouna",
+"acheteur": "Commune de Bizerte",
+"publie": "2026-12-25 14:52:58.992872",
+"limite": "2026-12-30 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 10000.0,
+"lots": [
+"Produit de désinfection pour le marché de gros Poisson zarzouna"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386904/S20261204772",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204690",
+"famille": "Hygiène / Désinfection",
+"objet": "Fourniture et pose de poubelles murales et acquisition des conteneurs  roulants",
+"objet_ar": "Fourniture et pose de poubelles murales et acquisition des conteneurs  roulants",
+"acheteur": "Institut National de Neurologie Tunis",
+"publie": "2026-12-25 09:45:33.865716",
+"limite": "2026-12-30 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"Fourniture et pose de poubelles murales et acquisition des conteneurs roulants"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386816/S20261204690",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204702",
+"famille": "Autres avis médicaux",
+"objet": "النفايات الطبية",
+"objet_ar": "النفايات الطبية",
+"acheteur": "المستشفى العسكري بقابس",
+"publie": "2026-12-25 10:32:01.142294",
+"limite": "2027-01-11 09:59:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 5000.0,
+"lots": [
+"النفايات الطبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386829/S20261204702",
+"prio": false,
+"reporte": false
+}
+]
+}
