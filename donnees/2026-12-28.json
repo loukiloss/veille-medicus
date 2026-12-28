@@ -1,0 +1,137 @@
+{
+"ao": [
+{
+"no": "20261201617",
+"famille": "Mobilier hospitalier",
+"objet": "Acquisition matériel, équipement et mobilier médical",
+"objet_ar": "اقتناء معدات تجهيزات وأثاث طبي",
+"acheteur": "Hôpital Régional de Msaken",
+"publie": "2026-12-26 18:56:36.747191",
+"limite": "2027-02-01 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142234/20261201617",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201616",
+"famille": "Hémodialyse",
+"objet": "Acquisition dispositifs médicaux pour hémodialyse",
+"objet_ar": "اقتناء مستلزمات خاصة بقسم تصفية الدم",
+"acheteur": "Hôpital Régional de Msaken",
+"publie": "2026-12-26 14:13:31.783876",
+"limite": "2027-01-30 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142233/20261201616",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261204848",
+"famille": "Cardiologie",
+"objet": "Acquisition consommable et matériels de cathétérisme",
+"objet_ar": "إقتناء مواد و أدوات قسطرة",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-26 12:10:32.903537",
+"limite": "2026-12-29 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Sonde diagnostic Mammaire interne/5 f — QTE 05",
+"Lasso avec anneau de 20 mm dans une gaine mobile permettant de fermer l’anneau du lasso — QTE 03",
+"Sonde diagnostic JL3.5/5f — QTE 250",
+"Sonde diagnostic JR4/5f — QTE 250",
+"Sonde diagnostic pigtail 5 F longueur de 110 à 130 cm — QTE 20",
+"Stents coronaires actifs à drogue de type LIMUS de Diamètre 3.5 et Longueur 24 ou 9 à 28 mm avec un pouvoir de sur expansion avec approbation FDA ou HAS — QTE 1",
+"Guide coronaire standard support modérée offrant une bonne réponse au torque 0.6gr ≤ tipload ≤ 1gr avec longueur ≤ 2 m — QTE 100",
+"Sonde diagnostic Multipurpose 5 F — QTE 10",
+"Sonde diagnostic JL4/5f — QTE 50",
+"Cathéter de thrombo-aspiration — QTE 02"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386988/S20261204848",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204821",
+"famille": "Mobilier hospitalier",
+"objet": "Acquisition Gaines tete de lit",
+"objet_ar": "Acquisition Gaines tete de lit",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-26 09:07:46.983084",
+"limite": "2027-01-08 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Gaines tete de lit"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386958/S20261204821",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204856",
+"famille": "Laboratoire",
+"objet": "Achat de réactifs de laboratoire pour le laboratoire Immunologie",
+"objet_ar": "Achat de réactifs de laboratoire pour le laboratoire Immunologie",
+"acheteur": "Hôpital La Rabta de Tunis",
+"publie": "2026-12-26 15:43:04.09857",
+"limite": "2026-12-29 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Réactifs de laboratoire"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386997/S20261204856",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204847",
+"famille": "Laboratoire",
+"objet": "المواد المتعلقة بالمخبر",
+"objet_ar": "المواد المتعلقة بالمخبر",
+"acheteur": "Ecole Supérieure des Sciences et Techniques de la Santé de Sfax",
+"publie": "2026-12-26 12:05:28.301345",
+"limite": "2027-01-11 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"المواد المتعلقة بالمخبر"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386987/S20261204847",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204851",
+"famille": "Hygiène / Désinfection",
+"objet": "مواد التنظيف",
+"objet_ar": "مواد التنظيف",
+"acheteur": "Ecole Supérieure des Sciences et Techniques de la Santé de Sfax",
+"publie": "2026-12-26 12:15:51.10993",
+"limite": "2027-01-11 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"مواد التنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386991/S20261204851",
+"prio": false,
+"reporte": false
+}
+]
+}
