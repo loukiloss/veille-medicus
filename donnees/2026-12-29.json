@@ -1,0 +1,422 @@
+{
+"ao": [
+{
+"no": "20261201660",
+"famille": "Cardiologie",
+"objet": "FOURNITURE, INSTALLATION ET MISE EN SERVICE D’ÉQUIPEMENTS MÉDICAUX POUR LE SERVICE CHIRURGIE CARDIO VASCULAIRE",
+"objet_ar": "اقتناء تجهيزات طبية لفائدة قسم جراحة القلب والشرايين",
+"acheteur": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+"publie": "2026-12-28 13:39:25.635953",
+"limite": "2027-01-20 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142274/20261201660",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201673",
+"famille": "Cardiologie",
+"objet": "la fourniture, l’installation et la mise en service des  équipements de cardiologie et de radiologie au profit de six (06) polycliniques de la CNSS",
+"objet_ar": "اقتناء وتركيب وتشغيل تجهيزات لفائدة عيادات طب القلب ووحدات الأشعة التابعة للمصحات",
+"acheteur": "Caisse Nationale de la Sécurité Sociale",
+"publie": "2026-12-28 15:07:00.809237",
+"limite": "2027-02-04 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142288/20261201673",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201685",
+"famille": "Laboratoire",
+"objet": "« Acquisition de 04 automates de diagnostic de la tuberculose par PCR en temps réel»",
+"objet_ar": "« Acquisition de 04 automates de diagnostic de la tuberculose par PCR en temps réel»",
+"acheteur": "Hôpital d’Enfants",
+"publie": "2026-12-29 00:20:39.556335",
+"limite": "2027-01-30 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142306/20261201685",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261204889",
+"famille": "Anesthésie / Réanimation",
+"objet": "Linge d'échantillonnage et piège à eau d'adaptateur des circuits respiratoires",
+"objet_ar": "Linge d'échantillonnage et piège à eau d'adaptateur des circuits respiratoires",
+"acheteur": "Hôpital Habib Bourguiba Sfax",
+"publie": "2026-12-28 10:30:28.00926",
+"limite": "2026-12-30 18:23:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"Linge d'échantillonnage CO2",
+"piège à eau d'adaptateur des circuits respiratoires"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387033/S20261204889",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204913",
+"famille": "Cardiologie",
+"objet": "Acquisition DES STENTS ACTIFS",
+"objet_ar": "إقتناء دعامات طبية",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-28 11:36:19.646102",
+"limite": "2026-12-30 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Stents coronaires actifs à polymère bio-dégradable ou permanent à élution de drogue de type LIMUS pour les lésions longues Diamètre de 2.5 à 3.5 ou 4 mm et longueur > 40 mm — QTE 15",
+"Stents coronaires actifs à polymère biodégradable à élution de drogue de type LIMUS Diamètre de 2.75 à 3.5 mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38 ou 40 mm) — QTE 40",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 4mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38mm ou 40 mm) — QTE 05",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 2.5 mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38mm ou 40 mm) — QTE 05"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387058/S20261204913",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204999",
+"famille": "Consommables médicaux",
+"objet": "CONSULTATION FOURNITURE HUILE COMPRESSEURS D AIR DU REMORQUEUR KERKOUENE-DIRECTION DU PORT DE LA GOULETTE",
+"objet_ar": "CONSULTATION FOURNITURE HUILE COMPRESSEURS D AIR DU REMORQUEUR KERKOUENE-DIRECTION DU PORT DE LA GOULETTE",
+"acheteur": "Office de la Marine Marchande et des Ports",
+"publie": "2026-12-28 16:28:22.465205",
+"limite": "2026-12-31 15:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 0,
+"lots": [
+"CONSULTATION FOURNITURE HUILE COMPRESSEURS D AIR DU REMORQUEUR KERKOUENE-DIRECTION DU PORT DE LA GOULETTE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387160/S20261204999",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205005",
+"famille": "Consommables médicaux",
+"objet": "acquisition pansement 2027",
+"objet_ar": "acquisition pansement 2027",
+"acheteur": "Hôpital Souk Lahad Kebili",
+"publie": "2026-12-28 16:48:18.770013",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"acquisition pansement 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387166/S20261205005",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205002",
+"famille": "Consommables médicaux",
+"objet": "acquisitions  fils de sutures 2027",
+"objet_ar": "acquisitions  fils de sutures 2027",
+"acheteur": "Hôpital Souk Lahad Kebili",
+"publie": "2026-12-28 16:38:32.283498",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"acquisitions fils de sutures 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387163/S20261205002",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205000",
+"famille": "Consommables médicaux",
+"objet": "acquisition accessoires médicaux 2027",
+"objet_ar": "اقتناء لوازم طبية لسنة 2027",
+"acheteur": "Hôpital Souk Lahad Kebili",
+"publie": "2026-12-28 16:35:45.019946",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"acquisition accessoires médicaux 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387161/S20261205000",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204948",
+"famille": "Hémodialyse",
+"objet": "Sel en pastille pour adoucisseurs d’une centrale de traitement des eaux pour hémodialyse",
+"objet_ar": "Sel en pastille pour adoucisseurs d’une centrale de traitement des eaux pour hémodialyse",
+"acheteur": "Hôpital Régional de Siliana",
+"publie": "2026-12-28 13:11:02.121758",
+"limite": "2027-01-11 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Sel en pastille pour adoucisseurs d’une centrale de traitement des eaux pour hémodialyse"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387101/S20261204948",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205004",
+"famille": "Laboratoire",
+"objet": "acquisition accessoires laboratoire 2027",
+"objet_ar": "acquisition accessoires laboratoire 2027",
+"acheteur": "Hôpital Souk Lahad Kebili",
+"publie": "2026-12-28 16:45:48.471964",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"acquisition accessoires laboratoire 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387165/S20261205004",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204890",
+"famille": "Hygiène / Désinfection",
+"objet": "C5-2027 PRODUIT DE NETTOYAGES 2027",
+"objet_ar": "C5-2027 PRODUIT DE NETTOYAGES 2027",
+"acheteur": "Hôpital régional de Tozeur",
+"publie": "2026-12-28 12:56:52.213173",
+"limite": "2027-01-07 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"C5-2027 PRODUIT DE NETTOYAGES 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387091/S20261204890",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204887",
+"famille": "Hygiène / Désinfection",
+"objet": "C3-2027 PRODUITS DE DESINFECTION 2027",
+"objet_ar": "C3-2027 PRODUITS DE DESINFECTION 2027",
+"acheteur": "Hôpital régional de Tozeur",
+"publie": "2026-12-28 12:47:59.68017",
+"limite": "2027-01-07 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"C3-2027 PRODUITS DE DESINFECTION 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387089/S20261204887",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204886",
+"famille": "Hygiène / Désinfection",
+"objet": "C2-2027 SACS POUBELLES 2027",
+"objet_ar": "C2-2027 SACS POUBELLES 2027",
+"acheteur": "Hôpital régional de Tozeur",
+"publie": "2026-12-28 12:44:09.992853",
+"limite": "2027-01-07 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"C2-2027 SACS POUBELLES 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387088/S20261204886",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204936",
+"famille": "Hygiène / Désinfection",
+"objet": "Acquisition des produits de nettoyage pour l'année 2027",
+"objet_ar": "Acquisition des produits de nettoyage pour l'année 2027",
+"acheteur": "Société de Transport Des Hydrocarbures Par Pipelines de Tunis",
+"publie": "2026-12-28 12:16:21.507132",
+"limite": "2027-01-11 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Acquisition des produits de nettoyage pour l'année 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387084/S20261204936",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204368",
+"famille": "Hygiène / Désinfection",
+"objet": "إقتناء مواد تنظيف",
+"objet_ar": "إقتناء مواد تنظيف",
+"acheteur": "Ministère de la Santé",
+"publie": "2026-12-29 08:56:51.572616",
+"limite": "2027-01-18 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"Détergent liquide",
+"Papier hygiénique 2 plis",
+"Papier essuie- tout en rouleau",
+"Serpillière",
+"Eponge végétale",
+"Chamoisine",
+"Pelle à ordure",
+"Sachet en plastique noir pour ordures GM avec plie",
+"Jax carré",
+"Lave vitre pistolet 500 ml",
+"Détartrant WC 500 ml",
+"Désodorisent parfumée (Eau de grésil)",
+"Balai en plastique",
+"Brosse WC",
+"Manche en bois 150 cm",
+"Manche en bois 120 cm",
+"Gant en plastique de nettoyage",
+"Sceau plastique 10 L",
+"Spontex",
+"Raclette",
+"Raclette avec un seule gomme",
+"Raclette pour vitre essuie glace avec éponge",
+"Poudre lessive à main 300 gr",
+"Tête de loup avec manche",
+"Peau de chamois",
+"Déboucheur",
+"Javel 05 L",
+"Savon liquide 05 L",
+"Savon parfumé 75 gr",
+"Insecticide 300 ml",
+"Air fraiche désodorisent parfumé 300 ml",
+"Papier mouchoir (distributeur de 100)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387173/S20261204368",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204998",
+"famille": "Autres avis médicaux",
+"objet": "CONSULTATION FOURNITURE DES PRODUITS PARAMEDICAUX POUR BESOIN DIRECTION DU PORT DE LA GOULETTE",
+"objet_ar": "CONSULTATION FOURNITURE DES PRODUITS PARAMEDICAUX POUR BESOIN DIRECTION DU PORT DE LA GOULETTE",
+"acheteur": "Office de la Marine Marchande et des Ports",
+"publie": "2026-12-28 16:24:29.927813",
+"limite": "2026-12-31 15:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"CONSULTATION FOURNITURE DES PRODUITS PARAMEDICAUX POUR BESOIN DIRECTION DU PORT DE LA GOULETTE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387159/S20261204998",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204977",
+"famille": "Autres avis médicaux",
+"objet": "Fourniture et pose de portes isoplanes en HPL stratifié pour les chambres patient",
+"objet_ar": "Fourniture et pose de portes isoplanes en HPL stratifié pour les chambres patient",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-28 13:58:57.405528",
+"limite": "2027-01-12 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Fourniture et pose de portes isoplanes en HPL stratifié pour les chambres patient"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387134/S20261204977",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204992",
+"famille": "Autres avis médicaux",
+"objet": "اقتناء نظارات طبية لفائدة مصلحة الطب المدرسي بالادارة الجهوية للصحة بالمنستير",
+"objet_ar": "اقتناء نظارات طبية لفائدة مصلحة الطب المدرسي بالادارة الجهوية للصحة بالمنستير",
+"acheteur": "Direction régionale de la santé de Monastir",
+"publie": "2026-12-28 15:11:21.37727",
+"limite": "2027-01-18 15:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"اقتناء نظارات طبية لفائدة مصلحة الطب المدرسي بالادارة الجهوية للصحة بالمنستير"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387151/S20261204992",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204126",
+"famille": "Délais reportés",
+"objet": "CONSOMMABLES FILTRES POUR LE TRAITEMENT D’AIR UNITE ET BLOC OPERATOIRE",
+"objet_ar": "CONSOMMABLES FILTRES POUR LE TRAITEMENT D’AIR UNITE ET BLOC OPERATOIRE",
+"acheteur": "Hôpital Aziza Othmana de Tunis",
+"publie": "2026-12-21 09:29:38.087432",
+"limite": "2027-01-11 09:00:00.0",
+"ancienne_limite": "2027-01-05 10:00:00.0",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"CONSOMMABLES FILTRES POUR LE TRAITEMENT D’AIR UNITE ET BLOC OPERATOIRE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386199/S20261204126",
+"prio": false,
+"reporte": true
+},
+{
+"no": "S20261204848",
+"famille": "Délais reportés",
+"objet": "Acquisition consommable et matériels de cathétérisme",
+"objet_ar": "إقتناء مواد و أدوات قسطرة",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-26 12:10:32.903537",
+"limite": "2026-12-30 11:00:00.0",
+"ancienne_limite": "2026-12-29 11:00:00.0",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Sonde diagnostic Mammaire interne/5 f — QTE 05",
+"Lasso avec anneau de 20 mm dans une gaine mobile permettant de fermer l’anneau du lasso — QTE 03",
+"Sonde diagnostic JL3.5/5f — QTE 250",
+"Sonde diagnostic JR4/5f — QTE 250",
+"Sonde diagnostic pigtail 5 F longueur de 110 à 130 cm — QTE 20",
+"Stents coronaires actifs à drogue de type LIMUS de Diamètre 3.5 et Longueur 24 ou 9 à 28 mm avec un pouvoir de sur expansion avec approbation FDA ou HAS — QTE 1",
+"Guide coronaire standard support modérée offrant une bonne réponse au torque 0.6gr ≤ tipload ≤ 1gr avec longueur ≤ 2 m — QTE 100",
+"Sonde diagnostic Multipurpose 5 F — QTE 10",
+"Sonde diagnostic JL4/5f — QTE 50",
+"Cathéter de thrombo-aspiration — QTE 02"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386988/S20261204848",
+"prio": false,
+"reporte": true
+}
+]
+}
