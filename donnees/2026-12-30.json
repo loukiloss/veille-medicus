@@ -1,0 +1,213 @@
+{
+"ao": [
+{
+"no": "20261201689",
+"famille": "Laboratoire",
+"objet": "acquisition des réactifs médicaux au profit du service laboratoire hrt pour l'année 2027",
+"objet_ar": "acquisition des réactifs médicaux au profit du service laboratoire hrt pour l'année 2027",
+"acheteur": "Hôpital Régional de Tataouine",
+"publie": "2026-12-29 11:55:48.32817",
+"limite": "2027-02-03 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142310/20261201689",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261205118",
+"famille": "Ophtalmologie",
+"objet": "اقتناء مستلزمات طب العيون لفائدة مجمع الصحة الاساسية بقبلي",
+"objet_ar": "اقتناء مستلزمات طب العيون لفائدة مجمع الصحة الاساسية بقبلي",
+"acheteur": "Groupement sante de base de Kebili",
+"publie": "2026-12-29 15:35:19.016044",
+"limite": "2027-01-12 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"اقتناء مستلزمات طب العيون لفائدة مجمع الصحة الاساسية بقبلي"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387291/S20261205118",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205134",
+"famille": "Consommables médicaux",
+"objet": "لوازم طبية",
+"objet_ar": "لوازم طبية",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-30 08:29:49.130423",
+"limite": "2027-01-11 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"لوازم طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387327/S20261205134",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205132",
+"famille": "Consommables médicaux",
+"objet": "لوازم طبية",
+"objet_ar": "لوازم طبية",
+"acheteur": "Hôpital militaire universitaire sfax",
+"publie": "2026-12-30 08:27:03.765154",
+"limite": "2027-01-11 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"لوازم طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387324/S20261205132",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205044",
+"famille": "Consommables médicaux",
+"objet": "Accessoires Medicaux",
+"objet_ar": "مستلزمات طبية",
+"acheteur": "Hôpital de circonscription fernana",
+"publie": "2026-12-29 11:03:27.053953",
+"limite": "2027-01-14 00:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Accessoires Medicaux"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387211/S20261205044",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261205021",
+"famille": "Consommables médicaux",
+"objet": "ACQUISITION DE MATERIEL D'ENTRETIEN (DEBROUSSAILLEUSE, TRONÇONNEUSE ET COMPRESSEUR D'AIR)",
+"objet_ar": "ACQUISITION DE MATERIEL D'ENTRETIEN (DEBROUSSAILLEUSE, TRONÇONNEUSE ET COMPRESSEUR D'AIR)",
+"acheteur": "Société Tunisienne des Marchés de Gros",
+"publie": "2026-12-29 09:48:46.054224",
+"limite": "2027-01-19 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel",
+"budget": 0,
+"lots": [
+"Débroussailleuse",
+"Tronçonneuse",
+"Compresseur d'air"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387186/S20261205021",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205076",
+"famille": "Hygiène / Désinfection",
+"objet": "اقتناء مواد التنظيف",
+"objet_ar": "اقتناء مواد التنظيف",
+"acheteur": "Hopital Régional Mahress",
+"publie": "2026-12-29 13:24:16.651526",
+"limite": "2027-01-05 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"اقتناء مواد التنظيف"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387244/S20261205076",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205018",
+"famille": "Hygiène / Désinfection",
+"objet": "Achat produit désinfectant",
+"objet_ar": "اقتناء مواد مطهرة",
+"acheteur": "المستشفى المحلي بالسبيخة",
+"publie": "2026-12-29 09:34:27.506952",
+"limite": "2027-01-11 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"اقتناء مواد مطهرة — produit désinfectant"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387182/S20261205018",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261205074",
+"famille": "Hygiène / Désinfection",
+"objet": "CONSULTATION  POUR L'APPROVISIONNEMENT EN PRODUITS D'HYGIENE ET DE DESINFECTION  ET EN PRODUITS D'ENTRETIEN",
+"objet_ar": "CONSULTATION  POUR L'APPROVISIONNEMENT EN PRODUITS D'HYGIENE ET DE DESINFECTION  ET EN PRODUITS D'ENTRETIEN",
+"acheteur": "Hôpital Aziza Othmana de Tunis",
+"publie": "2026-12-29 13:20:01.619936",
+"limite": "2027-01-14 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits d’entretien",
+"budget": 0,
+"lots": [
+"CONSULTATION POUR L'APPROVISIONNEMENT EN PRODUITS D'HYGIENE ET DE DESINFECTION ET EN PRODUITS D'ENTRETIEN"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387242/S20261205074",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261204690",
+"famille": "Délais reportés",
+"objet": "Fourniture et pose de poubelles murales et acquisition des conteneurs  roulants",
+"objet_ar": "Fourniture et pose de poubelles murales et acquisition des conteneurs  roulants",
+"acheteur": "Institut National de Neurologie Tunis",
+"publie": "2026-12-25 09:45:33.865716",
+"limite": "2027-01-05 11:00:00.0",
+"ancienne_limite": "2026-12-30 10:00:00.0",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"Fourniture et pose de poubelles murales et acquisition des conteneurs roulants"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386816/S20261204690",
+"prio": false,
+"reporte": true
+},
+{
+"no": "S20261204848",
+"famille": "Délais reportés",
+"objet": "Acquisition consommable et matériels de cathétérisme",
+"objet_ar": "إقتناء مواد و أدوات قسطرة",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-26 12:10:32.903537",
+"limite": "2026-12-31 11:00:00.0",
+"ancienne_limite": "2026-12-30 11:00:00.0",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Sonde diagnostic Mammaire interne/5 f — QTE 05",
+"Lasso avec anneau de 20 mm dans une gaine mobile permettant de fermer l’anneau du lasso — QTE 03",
+"Sonde diagnostic JL3.5/5f — QTE 250",
+"Sonde diagnostic JR4/5f — QTE 250",
+"Sonde diagnostic pigtail 5 F longueur de 110 à 130 cm — QTE 20",
+"Stents coronaires actifs à drogue de type LIMUS de Diamètre 3.5 et Longueur 24 ou 9 à 28 mm avec un pouvoir de sur expansion avec approbation FDA ou HAS — QTE 1",
+"Guide coronaire standard support modérée offrant une bonne réponse au torque 0.6gr ≤ tipload ≤ 1gr avec longueur ≤ 2 m — QTE 100",
+"Sonde diagnostic Multipurpose 5 F — QTE 10",
+"Sonde diagnostic JL4/5f — QTE 50",
+"Cathéter de thrombo-aspiration — QTE 02"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/386988/S20261204848",
+"prio": false,
+"reporte": true
+}
+]
+}
