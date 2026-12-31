@@ -1,0 +1,307 @@
+{
+"ao": [
+{
+"no": "20261201738",
+"famille": "Consommables médicaux",
+"objet": "بالتزود بمستلزمات طبية لفائدة قسم جراحة القلب و الشرايين",
+"objet_ar": "التزود بمستلزمات طبية لفائدة قسم جراحة القلب و الشرايين",
+"acheteur": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+"publie": "2026-12-30 09:19:47.478796",
+"limite": "2027-02-01 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142407/20261201738",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201786",
+"famille": "Consommables médicaux",
+"objet": "Fourniture, installation et mise en service de deux (02) compresseurs d’air pour les besoins de l’usine GPL de Gabes en un (01) seul lot",
+"objet_ar": "Fourniture, installation et mise en service de deux (02) compresseurs d’air pour les besoins de l’usine GPL de Gabes en un (01) seul lot",
+"acheteur": "Société Tunisienne d’Electricité et de Gaz",
+"publie": "2026-12-30 11:38:20.417746",
+"limite": "2027-02-10 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142470/20261201786",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201776",
+"famille": "Hémodialyse",
+"objet": "التزود بمستلزمات قسم تصفية الدم لسنة 2027",
+"objet_ar": "التزود بمستلزمات قسم تصفية الدم لسنة 2027",
+"acheteur": "المستشفى الجامعي الحببب بورقيبة بمدنين",
+"publie": "2026-12-30 11:19:49.31099",
+"limite": "2027-01-30 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142456/20261201776",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201805",
+"famille": "Chaussures / Tenues médicales",
+"objet": "APPEL D'OFFRE 15 2026 D'APPROV HABILLEMENT 2027",
+"objet_ar": "طلب عروض عدد 15 2026 الخاص باقتناء ازياء عمل و اغطية و مفروشات بعنوان سنة 2027",
+"acheteur": "Hôpital régional de kasserine",
+"publie": "2026-12-30 13:28:11.896152",
+"limite": "2027-02-02 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142512/20261201805",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201771",
+"famille": "Autres avis médicaux",
+"objet": "AO 04-2026-Acquisition des Equipements, Mobiliers Médicaux et divers",
+"objet_ar": "AO 04-2026-Acquisition des Equipements, Mobiliers Médicaux et divers",
+"acheteur": "Office National de la Famille et de la Population",
+"publie": "2026-12-30 10:48:54.361123",
+"limite": "2027-01-29 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142449/20261201771",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261205204",
+"famille": "Cardiologie",
+"objet": "Acquisition DES STENTS ACTIFS",
+"objet_ar": "إقتناء دعامات دوائية",
+"acheteur": "Hôpital Hédi Chaker  Sfax",
+"publie": "2026-12-30 14:17:39.302129",
+"limite": "2027-01-02 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Stents coronaires actifs à polymère bio-dégradable ou permenant à élution de drogue de type LIMUS pour les lésions longues Diamètre de 2.5 à 3.5 ou 4 mm et longueur > 40 mm — QTE 15",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 2.75 à 3.5 mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38 ou 40 mm) — QTE 40",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 4mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38mm ou 40 mm) — QTE 05",
+"Stents coronaires actifs à polymère bio-dégradable à élution de drogue de type LIMUS Diamètre de 2.5 mm et longueur De (8 Ou 9 ou12 ou 13) à ( 36 mm ou 38mm ou 40 mm) — QTE 05"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387401/S20261205204",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205164",
+"famille": "Bloc opératoire / Instruments",
+"objet": "Achat instrument pour service ccvt",
+"objet_ar": "Achat instrument pour service ccvt",
+"acheteur": "Hôpital Sahloul de Sousse",
+"publie": "2026-12-30 11:14:35.77307",
+"limite": "2027-01-09 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Achat instrument pour service ccvt"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387358/S20261205164",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205211",
+"famille": "Consommables médicaux",
+"objet": "إقتناء لوازم طبية",
+"objet_ar": "إقتناء لوازم طبية",
+"acheteur": "السجن المدني ببرج العامري",
+"publie": "2026-12-30 14:42:22.313402",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"إقتناء لوازم طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387409/S20261205211",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205210",
+"famille": "Consommables médicaux",
+"objet": "إقتناء لوازم طبية",
+"objet_ar": "إقتناء لوازم طبية",
+"acheteur": "السجن المدني ببرج العامري",
+"publie": "2026-12-30 14:38:02.284411",
+"limite": "2027-01-06 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"إقتناء لوازم طبية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387408/S20261205210",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205193",
+"famille": "Consommables médicaux",
+"objet": "AQUISITION DES BLOUSES ET TENUES",
+"objet_ar": "AQUISITION DES BLOUSES ET TENUES",
+"acheteur": "Hôpital Mahmoud El Matri de l’Ariana",
+"publie": "2026-12-30 13:12:23.433869",
+"limite": "2027-01-08 10:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"AQUISITION DES BLOUSES ET TENUES"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387390/S20261205193",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205174",
+"famille": "Consommables médicaux",
+"objet": "إقتناء لوازم طبية لصيدلية مجمع الصحة الأساسية بتوزر",
+"objet_ar": "إقتناء لوازم طبية لصيدلية مجمع الصحة الأساسية بتوزر",
+"acheteur": "المستشفى المحلي بدقاش",
+"publie": "2026-12-30 11:42:42.801164",
+"limite": "2027-01-13 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"إقتناء لوازم طبية لصيدلية مجمع الصحة الأساسية بتوزر"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387368/S20261205174",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261205185",
+"famille": "Hémodialyse",
+"objet": "C7-2027 FOURNITURE EN SEL EN PASTIILLES POUR SERVICE DIALYSE 2027",
+"objet_ar": "C7-2027 FOURNITURE EN SEL EN PASTIILLES POUR SERVICE DIALYSE 2027",
+"acheteur": "Hôpital régional de Tozeur",
+"publie": "2026-12-30 12:30:06.219895",
+"limite": "2027-01-09 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"C7-2027 FOURNITURE EN SEL EN PASTIILLES POUR SERVICE DIALYSE 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387380/S20261205185",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205248",
+"famille": "Laboratoire",
+"objet": "Achat des dispositifs médicaux et de réactifs de laboratoire pour divers services",
+"objet_ar": "Achat des dispositifs médicaux et de réactifs de laboratoire pour divers services",
+"acheteur": "Hôpital La Rabta de Tunis",
+"publie": "2026-12-30 16:35:58.649527",
+"limite": "2027-01-02 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"DMS POUR DIVERS SERVICES",
+"DMS POUR LE SERVICE NEPHROLOGIE",
+"REACTIS DE LABORATOIRE POUR LE SERVICE IMMUNOLOGIE"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387449/S20261205248",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205176",
+"famille": "Laboratoire",
+"objet": "إقتناء لوازم مخبرية لفائدة مخبر الوسيط بمجمع الصحة الأساسية بتوزر",
+"objet_ar": "إقتناء لوازم مخبرية لفائدة مخبر الوسيط بمجمع الصحة الأساسية بتوزر",
+"acheteur": "المستشفى المحلي بدقاش",
+"publie": "2026-12-30 11:49:54.531969",
+"limite": "2027-01-14 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"إقتناء لوازم مخبرية لفائدة مخبر الوسيط بمجمع الصحة الأساسية بتوزر"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387370/S20261205176",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261205141",
+"famille": "Hygiène / Désinfection",
+"objet": "ِConsultation N° 17/2026 (pour la 2eme fois) pour l'approvisionnement en fournitures et produits sanitaire d'entretien pour l'année 2027",
+"objet_ar": "الاستشارة رقم 17/2026 (للمرة الثانية) الخاصة بالتزود بمستلزمات ومنتجات صحية ومواد التنظيف لعام 2027",
+"acheteur": "La Presse de Tunisie SNIPE",
+"publie": "2026-12-30 09:03:37.914173",
+"limite": "2027-01-08 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"fournitures et produits sanitaire d'entretien"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387334/S20261205141",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205165",
+"famille": "Autres avis médicaux",
+"objet": "إقتناء مواد عطرية و الخبز و قوارير الغاز الطبيعي و لحوم بيضاء و البيض و لحوم حمراء  و مادة الحليب و الخضر و الغلال الموسمية",
+"objet_ar": "إقتناء مواد عطرية و الخبز و قوارير الغاز الطبيعي و لحوم بيضاء و البيض و لحوم حمراء  و مادة الحليب و الخضر و الغلال الموسمية",
+"acheteur": "Hôpital de Circonscription el haouaria",
+"publie": "2026-12-30 11:16:16.722942",
+"limite": "2027-01-13 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Nourriture",
+"budget": 0,
+"lots": [
+"إقتناء مواد عطرية و الخبز و قوارير الغاز الطبيعي و لحوم بيضاء و البيض و لحوم حمراء و مادة الحليب و الخضر و الغلال الموسمية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387359/S20261205165",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261201705",
+"famille": "Délais reportés",
+"objet": "Acquisition de 04 soufflets/ compensateurs métalliques de dilatation pour conduites d’échappement moto-compresseurs d’EL Borma.",
+"objet_ar": "Acquisition de 04 soufflets/ compensateurs métalliques de dilatation pour conduites d’échappement moto-compresseurs d’EL Borma.",
+"acheteur": "Société Tunisienne d’Electricité et de Gaz",
+"publie": "2026-12-07 10:01:14.469647",
+"limite": "2027-01-18 09:00:00.0",
+"ancienne_limite": "2027-01-07 09:00:00.0",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Acquisition de 04 soufflets/ compensateurs métalliques de dilatation pour conduites d’échappement moto-compresseurs d’EL Borma."
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/383523/S20261201705",
+"prio": false,
+"reporte": true
+}
+]
+}
