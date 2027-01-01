@@ -1,0 +1,302 @@
+{
+"ao": [
+{
+"no": "20261202130",
+"famille": "Bloc opératoire / Instruments",
+"objet": "Acquisition de dispositifs  pour la chirurgie des fractures de l’extrémité supérieure du Fémur",
+"objet_ar": "اقتناء  مستلزمات لجراحة كسور الجزء العلوي من عظمة الفخذ",
+"acheteur": "Ministère de la Santé",
+"publie": "2026-12-31 13:02:13.227543",
+"limite": "2027-01-29 11:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142675/20261202130",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201986",
+"famille": "Consommables médicaux",
+"objet": "إقتناء مستلزمات طبية لفائدة مختلف مخابر المستشفى",
+"objet_ar": "إقتناء مستلزمات طبية لفائدة مختلف مخابر المستشفى",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-31 09:13:17.446804",
+"limite": "2027-02-02 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142611/20261201986",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261202029",
+"famille": "Hémodialyse",
+"objet": "Acquisition des accessoires d'hémodialyse",
+"objet_ar": "إقتناء لوازم تصفية الدم",
+"acheteur": "Hôpital Régional Slim Hadhari de Kerkennah",
+"publie": "2026-12-31 09:32:16.419008",
+"limite": "2027-02-01 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142623/20261202029",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261201557",
+"famille": "Laboratoire",
+"objet": "Equipements de laboratoire",
+"objet_ar": "Equipements de laboratoire",
+"acheteur": "Ministère de la Santé",
+"publie": "2026-12-31 12:21:59.537396",
+"limite": "2027-02-26 09:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142191/20261201557",
+"prio": false,
+"reporte": false
+},
+{
+"no": "20261202134",
+"famille": "Autres avis médicaux",
+"objet": "Programme Interreg VI-A Next Italie-Tunisie 2021-2027 \nDécision n° C(2022) 8952 du 30 Novembre 2022\nAppel d’Offres N°03/2026 : fourniture, installation et la mise en service d’équipement scientifique \nProjet « Égalité Thérapeutique et Innovation Clinique - approche transfrontalière pour améliorer l’accessibilité aux soins pour les patients atteints de maladies rares » “ETIC, A1-4.5-161“",
+"objet_ar": "Programme Interreg VI-A Next Italie-Tunisie 2021-2027 \nDécision n° C(2022) 8952 du 30 Novembre 2022\nAppel d’Offres N°03/2026 : fourniture, installation et la mise en service d’équipement scientifique \nProjet « Égalité Thérapeutique et Innovation Clinique - approche transfrontalière pour améliorer l’accessibilité aux soins pour les patients atteints de maladies rares » “ETIC, A1-4.5-161“",
+"acheteur": "Faculté de Médecine de Tunis",
+"publie": "2026-12-31 13:52:49.823642",
+"limite": "2027-01-29 13:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142681/20261202134",
+"prio": false,
+"reporte": false
+}
+],
+"consultation": [
+{
+"no": "S20261205352",
+"famille": "Ophtalmologie",
+"objet": "Acquisition de matériel médical et des instruments de chirurgie pour le service d'Ophtalmologie",
+"objet_ar": "Acquisition de matériel médical et des instruments de chirurgie pour le service d'Ophtalmologie",
+"acheteur": "Hôpital La Rabta de Tunis",
+"publie": "2026-12-31 15:28:48.510355",
+"limite": "2027-01-12 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Matériel medical",
+"budget": 0,
+"lots": [
+"Matériel médical et instruments de chirurgie"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387570/S20261205352",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205295",
+"famille": "Cardiologie",
+"objet": "Achat des dispositifs medicaux pour la cardiologie",
+"objet_ar": "Achat des dispositifs medicaux pour la cardiologie",
+"acheteur": "Hôpital Sahloul de Sousse",
+"publie": "2026-12-31 11:49:39.738391",
+"limite": "2027-01-04 09:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Achat des dispositifs medicaux pour la cardiologie"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387500/S20261205295",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205282",
+"famille": "Bloc opératoire / Instruments",
+"objet": "Fourniture Vidéo capsules endoscopiques coliques",
+"objet_ar": "Fourniture Vidéo capsules endoscopiques coliques",
+"acheteur": "Hôpital Militaire Principal d’Instruction de Tunis",
+"publie": "2026-12-31 11:31:03.051058",
+"limite": "2027-01-07 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Vidéo capsules endoscopiques coliques"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387487/S20261205282",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205331",
+"famille": "Bloc opératoire / Instruments",
+"objet": "Acquisition des Lubrifiants en spray pour instruments chirurgicaux ( con n° 13/2027)",
+"objet_ar": "Acquisition des Lubrifiants en spray pour instruments chirurgicaux ( con n° 13/2027)",
+"acheteur": "Hôpital Mahmoud El Matri de l’Ariana",
+"publie": "2026-12-31 13:43:46.158964",
+"limite": "2027-01-09 11:30:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Acquisition des Lubrifiants en spray pour instruments chirurgicaux ( con n° 13/2027)"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387545/S20261205331",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205336",
+"famille": "Bloc opératoire / Instruments",
+"objet": "مواد التعقيم",
+"objet_ar": "مواد التعقيم",
+"acheteur": "Hopital Régional Mahress",
+"publie": "2026-12-31 14:17:59.616554",
+"limite": "2027-01-12 12:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"مواد التعقيم"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387550/S20261205336",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205341",
+"famille": "Consommables médicaux",
+"objet": "اقتناء مستلزمات طبية لفائدة قسم طب الأسنان بالمستشفى",
+"objet_ar": "اقتناء مستلزمات طبية لفائدة قسم طب الأسنان بالمستشفى",
+"acheteur": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+"publie": "2026-12-31 14:39:55.662663",
+"limite": "2027-01-05 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"اقتناء مستلزمات طبية لفائدة قسم طب الأسنان بالمستشفى"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387556/S20261205341",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205291",
+"famille": "Laboratoire",
+"objet": "Acquisition  et installation d’un automate d’immuno analyse",
+"objet_ar": "إستشارة إقتناء و تركيز جهاز الي  للتحليل المناعي",
+"acheteur": "Hôpital Circonscription de chorbane",
+"publie": "2026-12-31 11:41:09.04338",
+"limite": "2027-01-09 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"Acquisition et installation d’un automate d’immuno analyse"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387496/S20261205291",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261205285",
+"famille": "Laboratoire",
+"objet": "Acquisition de fournitures de laboratoire pour l'hôpital circonscription d'El Guettar pour l'année 2027",
+"objet_ar": "اقتناء لوازم المخبر التابعة للمستشفى المحلي بالقطار لسنة 2027",
+"acheteur": "Hôpital de circonscription d’Elguettar Gafsa",
+"publie": "2026-12-31 11:16:56.8178",
+"limite": "2027-01-14 11:08:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"اقتناء لوازم المخبر التابعة للمستشفى المحلي بالقطار لسنة 2027"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387490/S20261205285",
+"prio": true,
+"reporte": false
+},
+{
+"no": "S20261205358",
+"famille": "Dentaire",
+"objet": "2027معدات و مستلزمات قسم الأسنان",
+"objet_ar": "2027معدات و مستلزمات قسم الأسنان",
+"acheteur": "Hôpital Régional de Nefta",
+"publie": "2026-12-31 16:38:08.153521",
+"limite": "2027-01-13 08:31:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"معدات و مستلزمات قسم الأسنان"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387577/S20261205358",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205325",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "achat d'un dispositifs médicaux",
+"objet_ar": "achat d'un dispositifs médicaux",
+"acheteur": "Hôpital Charles Nicolle de Tunis",
+"publie": "2026-12-31 13:14:51.34042",
+"limite": "2027-01-08 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Produits pharmaceutiques",
+"budget": 0,
+"lots": [
+"Ballons auto gonflables à valve uni direction pour ventilation en pression povitive"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387537/S20261205325",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205362",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "اقتـــناء حاجيات المستشفى الجهوي بنفطة لوازم معدات طبية لسنة 2026.",
+"objet_ar": "اقتـــناء حاجيات المستشفى الجهوي بنفطة لوازم معدات طبية لسنة 2026.",
+"acheteur": "Hôpital Régional de Nefta",
+"publie": "2026-12-31 16:54:33.445576",
+"limite": "2027-01-20 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens · Autres Fournitures",
+"budget": 0,
+"lots": [
+"اقتـــناء حاجيات المستشفى الجهوي بنفطة لوازم معدات طبية لسنة 2027."
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387581/S20261205362",
+"prio": false,
+"reporte": false
+},
+{
+"no": "S20261205312",
+"famille": "Autres avis médicaux",
+"objet": "رفع النفايات الطبية و السوائل البيولوجية",
+"objet_ar": "رفع النفايات الطبية و السوائل البيولوجية",
+"acheteur": "Prison Kairouan",
+"publie": "2026-12-31 12:18:04.072986",
+"limite": "2027-01-08 08:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [
+"رفع النفايات الطبية و السوائل البيولوجية"
+],
+"lien": "https://www.tuneps.tn/portail/consultations/consultationdetails/387521/S20261205312",
+"prio": false,
+"reporte": false
+}
+]
+}
