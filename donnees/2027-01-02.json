@@ -1,0 +1,20 @@
+{
+"ao": [
+{
+"no": "20270100001",
+"famille": "Équipements / dispositifs médicaux (général)",
+"objet": "APPROVISIONNEMENT EN REACTIFS&DISPOSITIFS MEDICAUX SPECIFIQUES POUR LA FECONDATION INVITRO POUR L’UNITE P.M.A (2ème fois",
+"objet_ar": "التزود بالمواد الخاصة بقسم بيولوجيا الإنجاب وعلم الجينات",
+"acheteur": "Hôpital Aziza Othmana de Tunis",
+"publie": "2027-01-01 22:03:48.994972",
+"limite": "2027-01-16 10:00:00.0",
+"ancienne_limite": "",
+"type": "Fourniture de biens",
+"budget": 0,
+"lots": [],
+"lien": "https://www.tuneps.tn/portail/offres/details/142736/20270100001",
+"prio": false,
+"reporte": false
+}
+]
+}
